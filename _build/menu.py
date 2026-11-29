@@ -152,16 +152,28 @@ def _branch(label, inner, depth, status=""):
             'stroke="%s" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">'
             '<polyline points="9 6 15 12 9 18"></polyline></svg></a>'
             '<ul class="amp-mm-panel amp-mm-d%d%s">%s</ul></li>'
-            % (esc(label), _status(status), AMBER, depth, leaf, inner))
+            % (('<span style="font-weight:700;color:#fff">%s</span>' % esc(label)) if status
+               else esc(label), _status(status), AMBER, depth, leaf, inner))
+
+
+def _pill(text):
+    """Filled amber badge: the exclusive ranges must stand out in the menu."""
+    return ('<span style="display:inline-block;margin-top:6px;padding:3px 8px 2px;'
+            'border-radius:4px;background:%s;color:#0a1524;font-family:%s;font-size:0.66rem;'
+            'font-weight:700;letter-spacing:0.08em;line-height:1.35;text-transform:uppercase;'
+            'white-space:nowrap">%s</span>' % (AMBER, F_MONO, text))
 
 
 def _status(kind):
-    """Small line under a partner's name: Ampbio's status with that partner."""
+    """Ampbio's status with a partner, under the partner's name. Exclusive gets
+    the filled badge; authorised stays a plain line, so the two read apart."""
     if not kind:
         return ""
-    return ('<span style="display:block;margin-top:3px;font-family:%s;font-size:0.6rem;'
-            'letter-spacing:0.12em;text-transform:uppercase;color:%s">'
-            '%s Distributor in India</span>' % (F_MONO, AMBER, kind))
+    if kind == "Exclusive":
+        return '<span style="display:block">%s</span>' % _pill("Exclusive Distributor in India")
+    return ('<span style="display:block;margin-top:4px;font-family:%s;font-size:0.6rem;'
+            'letter-spacing:0.12em;text-transform:uppercase;color:#9fabbd">'
+            '%s Distributor in India</span>' % (F_MONO, kind))
 
 
 def build(products, categories, extra=""):
@@ -210,19 +222,19 @@ def build(products, categories, extra=""):
             'font-size:0.66rem;letter-spacing:0.16em;text-transform:uppercase;'
             'color:%s;border-bottom:1px solid %s">Virongy Biosciences &ndash; '
             'Virological Research Tools and Platforms'
-            '<span style="display:block;margin-top:5px;color:#c4cede">'
-            'Exclusive Distributor in India</span></li>' % (F_MONO, AMBER, HAIRLINE))
+            '<span style="display:block">%s</span></li>'
+            % (F_MONO, AMBER, HAIRLINE, _pill("Exclusive Distributor in India")))
 
     return ('<ul class="amp-mm-panel amp-mm-d1">%s%s%s%s%s</ul>'
             % (head, virus_tools, "".join(types), all_link, extra))
 
 
-def partners_head(title):
-    """Heading line that opens the other partners' rows, under Virongy's block."""
-    return ('<li class="amp-mm-head" style="padding:12px 16px 9px;font-family:%s;'
-            'font-size:0.66rem;letter-spacing:0.16em;text-transform:uppercase;'
-            'color:%s;border-top:1px solid %s;border-bottom:1px solid %s">%s</li>'
-            % (F_MONO, AMBER, HAIRLINE, HAIRLINE, title))
+def partners_divider():
+    """Rule between Virongy's block and the other partners' rows. No heading:
+    a heading such as "Other partner ranges" would demote Sepflow, which is as
+    exclusive as Virongy."""
+    return ('<li role="separator" aria-hidden="true" style="height:0;margin:4px 0 0;'
+            'border-top:1px solid %s"></li>' % HAIRLINE)
 
 
 def partner_branch(label, title, products, categories, folder, index, range_label,

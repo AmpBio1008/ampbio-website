@@ -8,7 +8,7 @@ of the homepage hero strip, from _build/jena-products.json.
 Writes:
   jena.html                                     range page
   jena/<slug>.html                              one page per product
-  index.html   between JENA-HERO-STRIP markers  second row of the hero strip
+  index.html   between JENA-HERO-STRIP markers  third row of the hero strip
   products.html  between JENA-BANNER markers    distributor card
 
 Ampbio is an AUTHORISED (not exclusive) distributor in India for Jena
@@ -189,7 +189,7 @@ def build_hero_strip(data):
 
 
 def build_banner(data):
-    """Distributor card on products.html, between Virongy's and Sepflow's."""
+    """Distributor card on products.html, after Virongy's and Sepflow's."""
     hero = data["hero"]
     text = ("Ampbio is an authorised distributor in India for Jena Bioscience, Germany. "
             "%d products across nucleotides, click-chemistry nucleosides, dNTPs and "

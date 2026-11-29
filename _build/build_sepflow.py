@@ -8,7 +8,7 @@ the existing pages, from _build/sepflow-products.json.
 Writes:
   sepflow.html                                    range page
   sepflow/<slug>.html                             one page per product
-  index.html     between SEPFLOW-HERO-STRIP markers   third row of the hero strip
+  index.html     between SEPFLOW-HERO-STRIP markers   second row of the hero strip
   products.html  between SEPFLOW-BANNER markers       distributor card
   sitemap.xml                                     rewritten with the Sepflow pages
 

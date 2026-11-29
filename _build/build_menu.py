@@ -59,14 +59,15 @@ def main():
     if bad:
         raise SystemExit("taxonomy errors:\n  " + "\n  ".join(bad))
 
-    # Further partners, in the order of the homepage hero rows.
+    # Further partners, in the order of the homepage hero rows: the exclusive
+    # Sepflow range straight under Virongy's, then Jena.
     partners = [
-        ("jena-products.json", "Jena Bioscience",
-         "Jena Bioscience &ndash; Nucleotides, Nucleosides and Cryo-EM Grids", "jena",
-         "jena.html", "View the full Jena Bioscience range", "Authorised"),
         ("sepflow-products.json", "Sepflow",
          "Sepflow &ndash; Chromatography and Protein Purification Systems", "sepflow",
          "sepflow.html", "View the full Sepflow range", "Exclusive"),
+        ("jena-products.json", "Jena Bioscience",
+         "Jena Bioscience &ndash; Nucleotides, Nucleosides and Cryo-EM Grids", "jena",
+         "jena.html", "View the full Jena Bioscience range", "Authorised"),
     ]
     rows = []
     for fname, label, title, folder, index, range_label, status in partners:
@@ -75,7 +76,7 @@ def main():
             cat = json.load(io.open(path, encoding="utf-8"))
             rows.append(menu.partner_branch(label, title, cat["products"], cat["categories"],
                                             folder, index, range_label, status))
-    extra = (menu.partners_head("Other Partner Ranges") + "".join(rows)) if rows else ""
+    extra = (menu.partners_divider() + "".join(rows)) if rows else ""
     panel = menu.build(data["products"], data["categories"], extra)
     write("menu.html", panel + "\n")
     print("menu.html          %.1f KB, %d product links, %d branches"

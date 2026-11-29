@@ -16,18 +16,19 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_virongy import (HERE, AMBER, NAVY, CARD, HAIRLINE, F_HEAD, F_MONO, esc, read,
                            write, replace_block)
 
-# In the order of the hero rows. Status words come from the agreements:
-# Virongy and Sepflow exclusive, Jena authorised.
+# In the order of the hero rows: the two exclusive ranges first, then Jena.
+# Status words come from the agreements: Virongy and Sepflow exclusive, Jena
+# authorised.
 PARTNERS = [
     ("virongy-products.json", "Virongy Biosciences", "USA", "assets/virongy-logo.webp",
      "Exclusive", "Pseudoviruses, neutralization assay kits, viral protein expression "
      "vectors and transduction reagents.", "virongy.html"),
-    ("jena-products.json", "Jena Bioscience", "Germany", "assets/jena-logo.svg",
-     "Authorised", "Nucleotides, click-chemistry nucleosides, dNTPs and Quantifoil® "
-     "cryo-EM grids.", "jena.html"),
     ("sepflow-products.json", "Sepflow", "China", "assets/sepflow-logo.webp",
      "Exclusive", "Chromatography and protein purification systems, ChromX software, "
      "pumps and valve modules.", "sepflow.html"),
+    ("jena-products.json", "Jena Bioscience", "Germany", "assets/jena-logo.svg",
+     "Authorised", "Nucleotides, click-chemistry nucleosides, dNTPs and Quantifoil® "
+     "cryo-EM grids.", "jena.html"),
 ]
 
 
