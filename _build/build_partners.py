@@ -56,6 +56,22 @@ def card(name, country, logo, kind, blurb, href, n):
             "blurb": esc(blurb), "n": n})
 
 
+def build_hero_line():
+    """One line under the homepage headline naming every partner, grouped by
+    status: the exclusive ranges first in amber, then the authorised one."""
+    groups = []
+    for kind in ("Exclusive", "Authorised"):
+        names = [(name, href) for _f, name, _c, _l, k, _b, href in PARTNERS if k == kind]
+        if not names:
+            continue
+        links = '<span class="amp-hd-sep" aria-hidden="true">&middot;</span>'.join(
+            '<a href="%s">%s</a>' % (href, esc(name)) for name, href in names)
+        groups.append('<span class="amp-hd-grp amp-hd-%s"><span class="amp-hd-kind">%s '
+                      'Distributor in India</span><span class="amp-hd-names">%s</span></span>'
+                      % (kind.lower(), kind, links))
+    return '\n      <div class="amp-hero-dist">%s</div>\n      ' % "".join(groups)
+
+
 def build_band():
     cards = []
     for fname, name, country, logo, kind, blurb, href in PARTNERS:
@@ -84,8 +100,11 @@ def build_band():
 
 
 def main():
-    write("index.html", replace_block(read("index.html"), "PARTNERS-BAND", build_band()))
-    print("index.html        partners band, %d partners" % len(PARTNERS))
+    home = replace_block(read("index.html"), "PARTNERS-BAND", build_band())
+    home = replace_block(home, "HERO-PARTNERS", build_hero_line())
+    write("index.html", home)
+    print("index.html        partners band and hero distributor line, %d partners"
+          % len(PARTNERS))
 
 
 if __name__ == "__main__":
