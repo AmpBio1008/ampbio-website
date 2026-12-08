@@ -37,9 +37,13 @@ STATUS = {PEPTIDES: "Exclusive"}
 DEFAULT_STATUS = "Authorised"
 # Two lines, so neither half is ever split by a wrap: exclusive in amber,
 # authorised in grey, as everywhere else on the site.
-DISTRIBUTOR_LINE = ('Exclusive Distributor in India &middot; Peptides'
+# "in India · scope" never breaks, so a narrow screen wraps after
+# "Distributor" and the scope never starts a line on its own.
+DISTRIBUTOR_LINE = ('Exclusive Distributor <span class="amp-nw" style="white-space:nowrap">in India '
+                    '&middot; Peptides</span>'
                     '<span style="display:block;margin-top:8px;color:#c4cede">'
-                    'Authorised Distributor in India &middot; Antibodies &amp; kits</span>')
+                    'Authorised Distributor <span class="amp-nw" style="white-space:nowrap">in India '
+                    '&middot; Antibodies &amp; kits</span></span>')
 BANNER_LINE = DISTRIBUTOR_LINE
 LOGO = "assets/cohesion-logo.webp"
 

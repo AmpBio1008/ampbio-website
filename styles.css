@@ -194,6 +194,9 @@ h1.amp-hero-h1 { font-size: clamp(1.6rem, 2.6vw, 2.3rem) !important; }
   .amp-hero-strip { margin-top: 12px; --spt: 10px; --spb: 12px; gap: 8px;
     --th: clamp(64px, calc((100vh - 470px) / var(--rows)), 140px); }
 }
+/* "in India · scope" is kept on one line, except where even that is wider
+   than a 320px phone */
+@media (max-width: 359px) { .amp-nw { white-space: normal !important; } }
 /* "Our partners" band under the homepage hero */
 @media (max-width: 1024px) { .amp-partner { padding: 20px 20px 18px !important; } }
 @media (max-width: 1100px) { .amp-partners { grid-template-columns: repeat(2,1fr) !important; } }

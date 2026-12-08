@@ -46,9 +46,10 @@ def status_lines(status):
     """The card's status: one block per (kind, scope), the scope after a dot.
     Exclusive in amber, authorised in grey, as in the hero line and the menu."""
     return "".join(
-        '<span style="display:block;%scolor:%s">%s Distributor in India%s</span>'
+        '<span style="display:block;%scolor:%s">%s Distributor %s</span>'
         % ("margin-top:6px;" if i else "", AMBER if kind == "Exclusive" else "#c4cede", kind,
-           (" &middot; %s" % esc(scope)) if scope else "")
+           ('<span class="amp-nw" style="white-space:nowrap">in India &middot; %s</span>' % esc(scope))
+           if scope else "in India")
         for i, (kind, scope, _h) in enumerate(status))
 
 
