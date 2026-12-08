@@ -13,8 +13,8 @@ Writes:
 
 Ampbio is an AUTHORISED (not exclusive) distributor in India for Jena
 Bioscience; every line that says so comes from DISTRIBUTOR_LINE. The range
-starts with the 8 products Jena features on its own homepage; add products to
-the catalogue and re-run to grow it. Same page template as Virongy and Sepflow
+starts with the 8 products Jena features on its own homepage, then 8 more from
+the same families; add products to the catalogue and re-run to grow it. Same page template as Virongy and Sepflow
 (pages.py). Nothing links to jenabioscience.com and no prices are shown.
 Product text is from Jena's public product pages and data sheets
 (_build/jena_assets.py); the structure drawings from _build/fetch_jena.py.

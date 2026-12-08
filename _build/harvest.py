@@ -111,6 +111,13 @@ FEATURED = [
     "hiv-pseudoviral-neutralization-assay-kit-copy",        # 44
     "nipah-pseudoviral-neutralization-assay-kit",           # 49
     "rabies-pseudoviral-neutralization-assay-kit-copy",     # 50
+    # Added Dec 2026 after the customer's 11, so the row is wider than a laptop
+    # screen and no product shows twice at once (pictures unlike the 11 above).
+    "sars-cov-2-pseudoviruses",
+    "hiv-rev-dependent-reporter-cells-copy",
+    "infectin",
+    "exomaxed",
+    "viral-rna-and-dna-extraction-kits",
 ]
 
 # Attribute labels that carry a price hint in Virongy's own naming.

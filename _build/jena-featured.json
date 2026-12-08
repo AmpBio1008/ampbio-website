@@ -1,5 +1,5 @@
 {
- "_note": "Jena Bioscience featured products for the homepage hero strip - the 8 in the 'Featured Products' block on jenabioscience.com (Oct 2026), same order. Images are fetched and converted by _build/fetch_jena.py. No prices, no links to jenabioscience.com.",
+ "_note": "Jena Bioscience products for the homepage hero strip and the range: first the 8 in the 'Featured Products' block on jenabioscience.com (Oct 2026), same order; then 8 more from the same families (non-hydrolysable, click-chemistry and biotin-labelled nucleotides, Quantifoil grids), added Dec 2026. Images are fetched and converted by _build/fetch_jena.py. No prices, no links to jenabioscience.com.",
  "partner": "Jena Bioscience",
  "featured": [
   {"slug": "atpgammas", "sku": "NU-406", "name": "ATPγS", "area": "Nucleotides & Nucleosides",
@@ -18,6 +18,23 @@
   {"slug": "5-edu", "sku": "CLK-N001", "name": "5-Ethynyl-2'-deoxyuridine (5-EdU)", "area": "Nucleotides & Nucleosides",
    "src": "/image/ViewImageFit:800x604://images/Structures/CLK-N001.png", "kind": "structure"},
   {"slug": "gppnhp", "sku": "NU-401", "name": "GppNHp (GMPPNP) – Tetralithium Salt", "area": "Nucleotides & Nucleosides",
-   "src": "/image/ViewImageFit:800x604://images/Structures/NU-401.png", "kind": "structure"}
+   "src": "/image/ViewImageFit:800x604://images/Structures/NU-401.png", "kind": "structure"},
+  {"slug": "5-edc", "sku": "CLK-N003", "name": "5-Ethynyl-2'-deoxycytidine (5-EdC)", "area": "Nucleotides & Nucleosides",
+   "src": "/image/ViewImageFit:800x604://images/Structures/CLK-N003.png", "kind": "structure"},
+  {"slug": "appnhp", "sku": "NU-407", "name": "AppNHp (AMPPNP)", "area": "Nucleotides & Nucleosides",
+   "src": "/image/ViewImageFit:800x604://images/Structures/NU-407.png", "kind": "structure"},
+  {"slug": "biotin-16-dutp", "sku": "NU-803-BIO16", "name": "Biotin-16-dUTP", "area": "Nucleotides & Nucleosides",
+   "src": "/image/ViewImageFit:800x604://images/Structures/NU-803-BIO16.png", "kind": "structure"},
+  {"slug": "quantifoil-r22-cu200-finder", "sku": "X-103-CU200FG", "name": "Quantifoil® R 2/2 on G200F1 Copper Finder Grids", "area": "Crystallography & Cryo-EM",
+   "src": "/images/e64997340a/Finder_Grids_G200F1_s.png", "kind": "diagram", "crop": [0, 0, 145, 150],
+   "_why": "the product page has no picture; this is the G200F1 grid drawing from Jena's Quantifoil finder-grids page, cropped to the grid (its 200-mesh label and detail inset left out)"},
+  {"slug": "gtpgammas", "sku": "NU-412", "name": "GTPγS", "area": "Nucleotides & Nucleosides",
+   "src": "/image/ViewImageFit:800x604://images/Structures/NU-412.png", "kind": "structure"},
+  {"slug": "5-eutp", "sku": "CLK-T08", "name": "5-Ethynyl-UTP (5-EUTP)", "area": "Nucleotides & Nucleosides",
+   "src": "/image/ViewImageFit:800x604://images/Structures/CLK-T08.png", "kind": "structure"},
+  {"slug": "appcp", "sku": "NU-422", "name": "AppCp (AMPPCP)", "area": "Nucleotides & Nucleosides",
+   "src": "/image/ViewImageFit:800x604://images/Structures/NU-422.png", "kind": "structure"},
+  {"slug": "5-edctp", "sku": "CLK-113", "name": "5-Ethynyl-dCTP (5-EdCTP)", "area": "Nucleotides & Nucleosides",
+   "src": "/image/ViewImageFit:800x604://images/Structures/CLK-113.png", "kind": "structure"}
  ]
 }

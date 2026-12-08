@@ -52,6 +52,14 @@ PRODUCTS = [
     # the web image is a blank blue rectangle; this is the data sheet's drawing
     ("exendin-4", "CCP1201", PEP, "CCP1201_1_hires.png", "Chemical structure"),
     ("neuropeptide-y-13-36-human", "CCP1339", PEP, "CCP1339_1.jpg", "Chemical structure"),
+    ("ghrelin-human", "CCP1228", PEP, "CCP1228_1.jpg", "Chemical structure"),
+    ("leuprolide", "CCP1287", PEP, "CCP1287_1.jpg", "Chemical structure"),
+    ("galanin-human", "CCP1214", PEP, "CCP1214_1_hires.png", "Chemical structure"),
+    ("magainin-2", "CCP1299", PEP, "CCP1299_1_hires.png", "Chemical structure"),
+    ("neurotensin", "CCP1343", PEP, "CCP1343_1_hires.png", "Chemical structure"),
+    ("endothelin-1-human", "CCP1190", PEP, "CCP1190_1.jpg", "Chemical structure"),
+    ("kisspeptin-10", "CCP2548", PEP, "CCP2548_1.jpg", "Chemical structure"),
+    ("glucagon-human", "CCP1243", PEP, "CCP1243_1_hires.png", "Chemical structure"),
     ("pyruvate-carboxylase-activity-assay-kit", "CAK1262", KIT, "CAK1262_1_hires.png",
      "Representative standard curve"),
     ("glutamine-synthetase-activity-assay-kit", "CAK1021", KIT, "CAK1021_2_hires.png",
@@ -75,6 +83,25 @@ SUMMARY = {
     "CCP1339": ("Neuropeptide Y (13-36), human, is a synthetic C-terminal fragment of "
                 "neuropeptide Y, residues 13 to 36, supplied as a lyophilised powder of "
                 "> 95% purity."),
+    # Cohesion's one sentence, with the spec facts it needs to stand alone.
+    "CCP1343": ("Neurotensin, pGlu-Leu-Tyr-Glu-Asn-Lys-Pro-Arg-Arg-Pro-Tyr-Ile-Leu-OH, is a "
+                "tridecapeptide with a wide spectrum of pharmacological effects, supplied as a "
+                "synthetic lyophilised powder of > 95% purity."),
+    # Cohesion's opening sentences; the rest of its paragraph names reviewers
+    # without references (CCP1190) or has a typo, "glucacon" (CCP1243).
+    "CCP1190": ("Endothelin-1, a 21-amino acid peptide from vascular endothelial cells of "
+                "different mammalian species, is one of the most potent vasoconstrictors. "
+                "ET-1 exerts a wide variety of effects on both vascular and non-vascular "
+                "(e.g. heart, lung, brain) tissues."),
+    "CCP1243": ("Glucagon is a 29 amino acid containing peptide hormone processed from "
+                "proglucagon. As a counterregulatory hormone for insulin, glucagon plays a "
+                "critical role in maintaining glucose homeostasis in vivo in both animals and "
+                "humans. Not surprisingly, glucagon and glucagon receptor have been pursued "
+                "extensively as potential targets for the therapeutic treatment of diabetes."),
+    # No Application text on Cohesion's page or data sheet: spec facts only.
+    "CCP2548": ("Kisspeptin-10, Tyr-Asn-Trp-Asn-Ser-Phe-Gly-Leu-Arg-Phe-NH2, is a synthetic "
+                "C-terminally amidated peptide supplied as a lyophilised powder of > 95% "
+                "purity."),
     "CMA1199": ("Recombinant rabbit monoclonal antibody to BCL2 (apoptosis regulator Bcl-2). "
                 "It recognises endogenous levels of BCL2 protein in human, mouse and rat "
                 "samples and is validated for western blot, immunohistochemistry and "

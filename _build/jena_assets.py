@@ -71,12 +71,13 @@ def main(products_path, pdf_dir):
         print("%-26s %-26s docs:%d" % (slug, p["category"], len(docs)))
 
     data = {
-        "source": "jenabioscience.com product pages and data sheets, read Nov 2026",
+        "source": "jenabioscience.com product pages and data sheets, read Nov and Dec 2026",
         "categories": [NUC, CRYO],
         "featured": [p["slug"] for p in products],
         "lead": ("Ampbio is an authorised distributor in India for Jena Bioscience, Germany. "
-                 "This range opens with the products Jena features: non-hydrolysable and "
-                 "click-chemistry nucleotides, a dNTP bundle and Quantifoil® cryo-EM grids."),
+                 "This range opens with the products Jena features and more from the same "
+                 "families: non-hydrolysable, click-chemistry and biotin-labelled nucleotides, "
+                 "a dNTP bundle and Quantifoil® cryo-EM grids."),
         "hero": {"image": "assets/plat-chemicals.webp",
                  "alt": "Molecular structure", "position": "70% center"},
         "products": products,

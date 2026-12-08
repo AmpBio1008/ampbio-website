@@ -1,5 +1,5 @@
 {
- "source": "jenabioscience.com product pages and data sheets, read Nov 2026",
+ "source": "jenabioscience.com product pages and data sheets, read Nov and Dec 2026",
  "categories": [
   "Nucleotides & Nucleosides",
   "Crystallography & Cryo-EM"
@@ -12,9 +12,17 @@
   "dntp-bundle",
   "quantifoil-r12-13-cu300",
   "5-edu",
-  "gppnhp"
+  "gppnhp",
+  "5-edc",
+  "appnhp",
+  "biotin-16-dutp",
+  "quantifoil-r22-cu200-finder",
+  "gtpgammas",
+  "5-eutp",
+  "appcp",
+  "5-edctp"
  ],
- "lead": "Ampbio is an authorised distributor in India for Jena Bioscience, Germany. This range opens with the products Jena features: non-hydrolysable and click-chemistry nucleotides, a dNTP bundle and Quantifoil® cryo-EM grids.",
+ "lead": "Ampbio is an authorised distributor in India for Jena Bioscience, Germany. This range opens with the products Jena features and more from the same families: non-hydrolysable, click-chemistry and biotin-labelled nucleotides, a dNTP bundle and Quantifoil® cryo-EM grids.",
  "hero": {
   "image": "assets/plat-chemicals.webp",
   "alt": "Molecular structure",
@@ -75,7 +83,7 @@
       ],
       [
        "Spectroscopic properties",
-       "Λ max 259 nm, ε 15.4 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
+       "λ max 259 nm, ε 15.4 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
       ]
      ]
     },
@@ -201,7 +209,7 @@
       ],
       [
        "Spectroscopic properties",
-       "Λ max 252 nm, ε 13.7 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
+       "λ max 252 nm, ε 13.7 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
       ]
      ]
     },
@@ -313,7 +321,7 @@
       ],
       [
        "Spectroscopic properties",
-       "Λ max 286 nm, ε 12.0 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
+       "λ max 286 nm, ε 12.0 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
       ]
      ]
     },
@@ -421,7 +429,7 @@
       ],
       [
        "Spectroscopic properties",
-       "Λ max 288 nm, ε 12.0 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
+       "λ max 288 nm, ε 12.0 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
       ]
      ]
     },
@@ -495,15 +503,15 @@
      "rows": [
       [
        "Synonyms",
-       "DATP, dCTP, dGTP and dTTP 100 mM solutions; 2'-Deoxyadenosine-5'-triphosphate, Sodium salt; 2'-Deoxycytidine-5'-triphosphate, Sodium salt; 2'-Deoxyguanosine-5'-triphosphate, Sodium salt; 2'-Deoxythymidine-5'-triphosphate, Sodium salt"
+       "dATP, dCTP, dGTP and dTTP 100 mM solutions; 2'-Deoxyadenosine-5'-triphosphate, Sodium salt; 2'-Deoxycytidine-5'-triphosphate, Sodium salt; 2'-Deoxyguanosine-5'-triphosphate, Sodium salt; 2'-Deoxythymidine-5'-triphosphate, Sodium salt"
       ],
       [
        "Molecular formula",
-       "DATP: C10H16N5O12P3 (free acid); dCTP: C9H16N3O13P3 (free acid); dGTP: C10H16N5O13P3 (free acid); dTTP: C10H17N2O14P3 (free acid)"
+       "dATP: C10H16N5O12P3 (free acid); dCTP: C9H16N3O13P3 (free acid); dGTP: C10H16N5O13P3 (free acid); dTTP: C10H17N2O14P3 (free acid)"
       ],
       [
        "Molecular weight",
-       "DATP: 491.18 g/mol (free acid); dCTP: 467.15 g/mol (free acid); dGTP: 507.18 g/mol (free acid); dTTP: 482.17 g/mol (free acid)"
+       "dATP: 491.18 g/mol (free acid); dCTP: 467.15 g/mol (free acid); dGTP: 507.18 g/mol (free acid); dTTP: 482.17 g/mol (free acid)"
       ],
       [
        "Purity",
@@ -523,7 +531,7 @@
       ],
       [
        "Spectroscopic properties",
-       "DATP: λ max 259 nm, ε 15.1 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.0); dCTP: λ max 271 nm, ε 8.9 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.0); dGTP: λ max 252 nm, ε 14.2 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.0); dTTP: λ max 267 nm, ε 9.5 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.0)"
+       "dATP: λ max 259 nm, ε 15.1 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.0); dCTP: λ max 271 nm, ε 8.9 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.0); dGTP: λ max 252 nm, ε 14.2 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.0); dTTP: λ max 267 nm, ε 9.5 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.0)"
       ]
      ]
     },
@@ -711,7 +719,7 @@
       ],
       [
        "Spectroscopic properties",
-       "Λ max 288 nm, ε 12.0 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
+       "λ max 288 nm, ε 12.0 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
       ]
      ]
     },
@@ -816,7 +824,7 @@
       ],
       [
        "Spectroscopic properties",
-       "Λ max 252 nm, ε 13.7 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
+       "λ max 252 nm, ε 13.7 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
       ]
      ]
     },
@@ -872,6 +880,864 @@
    "image": "assets/jena-gppnhp-card.webp",
    "hero_image": "assets/jena-gppnhp-main.webp",
    "tile_image": "assets/jena-gppnhp.webp",
+   "doc_count": 2
+  },
+  {
+   "slug": "5-edc",
+   "name": "5-Ethynyl-2'-deoxycytidine (5-EdC)",
+   "sku": "CLK-N003",
+   "category": "Nucleotides & Nucleosides",
+   "synonyms": [
+    "5-Ethynyl-2'-deoxycytidine"
+   ],
+   "options": [
+    {
+     "label": "Pack size",
+     "values": [
+      "10 mg (CLK-N003-10)"
+     ]
+    }
+   ],
+   "specs": [
+    {
+     "group": "Product data",
+     "rows": [
+      [
+       "Synonyms",
+       "5-Ethynyl-2'-deoxycytidine"
+      ],
+      [
+       "CAS number",
+       "69075-47-4"
+      ],
+      [
+       "Molecular formula",
+       "C11H13N3O4"
+      ],
+      [
+       "Molecular weight",
+       "251.24 g/mol"
+      ],
+      [
+       "Exact mass",
+       "251.09 g/mol"
+      ],
+      [
+       "Purity",
+       "≥ 99 % (HPLC)"
+      ],
+      [
+       "Form",
+       "Solid"
+      ],
+      [
+       "Colour",
+       "Off-white"
+      ],
+      [
+       "Solubility",
+       "DMSO"
+      ],
+      [
+       "Spectroscopic properties",
+       "λ max 291 nm, ε 8.5 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
+      ]
+     ]
+    },
+    {
+     "group": "Shipping and storage",
+     "rows": [
+      [
+       "Shipping",
+       "Shipped at ambient temperature"
+      ],
+      [
+       "Storage conditions",
+       "Store at -20 °C; store dry and under inert gas; Short term exposure (up to 1 week cumulative) to ambient temperature possible."
+      ],
+      [
+       "Shelf life",
+       "12 months after date of delivery"
+      ],
+      [
+       "Intended use",
+       "For research use only"
+      ]
+     ]
+    }
+   ],
+   "summary": "5-EdC (5-Ethynyl-2'-deoxycytidine) can be used as a replacement for BrdU (5-Bromo-2'-deoxyuridine) to measure de novo DNA synthesis during the S-phase of the cell cycle. 5-EdC is cell permeable and incorporates into replicating DNA instead of its natural analog thymidine. The resulting ethynyl-functionalized DNA can subsequently be detected via Cu(I)-catalyzed click chemistry that offers the choice to introduce a Biotin group (via Azides of Biotin) for subsequent purification tasks or a fluorescent group (via Azides of fluorescent dyes) for subsequent microscopic imaging.",
+   "applications": [
+    "DNA synthesis monitoring"
+   ],
+   "features": [],
+   "ligands": [],
+   "contents": [],
+   "docs": [
+    {
+     "label": "Data sheet",
+     "path": "assets/docs/jena/CLK-N003.0005.pdf"
+    },
+    {
+     "label": "Safety data sheet",
+     "path": "assets/docs/jena/CLK-N003_MSDS.0004.pdf"
+    }
+   ],
+   "image": "assets/jena-5-edc-card.webp",
+   "hero_image": "assets/jena-5-edc-main.webp",
+   "tile_image": "assets/jena-5-edc.webp",
+   "doc_count": 2
+  },
+  {
+   "slug": "appnhp",
+   "name": "AppNHp (AMPPNP)",
+   "sku": "NU-407",
+   "category": "Nucleotides & Nucleosides",
+   "synonyms": [
+    "(AMPPNP)",
+    "Adenosine-5'-[(β,γ)-imido]triphosphate, Tetralithium salt",
+    "AMPPNHP"
+   ],
+   "options": [
+    {
+     "label": "Pack sizes",
+     "values": [
+      "10 mg (NU-407-10)",
+      "50 mg (NU-407-50)"
+     ]
+    }
+   ],
+   "specs": [
+    {
+     "group": "Product data",
+     "rows": [
+      [
+       "Synonyms",
+       "AMPPNP; Adenosine-5'-[(β,γ)-imido]triphosphate, Tetralithium salt; AMPPNHP"
+      ],
+      [
+       "CAS number",
+       "72957-42-7"
+      ],
+      [
+       "Molecular formula",
+       "C10H17N6O12P3 (free acid)"
+      ],
+      [
+       "Molecular weight",
+       "506.19 g/mol (free acid)"
+      ],
+      [
+       "Exact mass",
+       "506.01 g/mol (free acid)"
+      ],
+      [
+       "Purity",
+       "≥ 95 % (HPLC)"
+      ],
+      [
+       "Form",
+       "Solid"
+      ],
+      [
+       "Colour",
+       "White to off-white"
+      ],
+      [
+       "Spectroscopic properties",
+       "λ max 259 nm, ε 15.4 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
+      ]
+     ]
+    },
+    {
+     "group": "Shipping and storage",
+     "rows": [
+      [
+       "Shipping",
+       "Shipped on dry ice"
+      ],
+      [
+       "Storage conditions",
+       "Store at -20 °C"
+      ],
+      [
+       "Shelf life",
+       "6 months after date of delivery"
+      ],
+      [
+       "Handling",
+       "For reasons of stability, please make sure that the pH value of a solution of this product never drops below 7.0. This can be achieved by dissolving the nucleotide in a buffer of your choice (50 - 100 mM, pH 7 - 10). Dissolve and adjust concentration photometrically. When stored at -20 °C, product may hydrolyze, thereby forming AppNH2 at a rate of up to 1 % per month."
+      ],
+      [
+       "Intended use",
+       "For research use only"
+      ]
+     ]
+    }
+   ],
+   "summary": "AppNHp (AMPPNP; adenosine-5'-[(β,γ)-imido]triphosphate, tetralithium salt) is a non-hydrolysable ATP analogue: nucleoside phosphates stabilised against hydrolytic degradation can bind nucleoside receptors directly. Applications include X-ray analysis and hydrolysis studies, and it is an agonistic ligand, mainly for nucleoside receptor A1.",
+   "applications": [
+    "X-ray analysis",
+    "Hydrolysis studies",
+    "Agonistic ligand, mainly for nucleoside receptor A1"
+   ],
+   "features": [],
+   "ligands": [
+    "Thymidylate kinase",
+    "Ligand for the P2Y2 receptor"
+   ],
+   "contents": [],
+   "docs": [
+    {
+     "label": "Data sheet",
+     "path": "assets/docs/jena/NU-407.0004.pdf"
+    },
+    {
+     "label": "Safety data sheet",
+     "path": "assets/docs/jena/NU-407_MSDS.0004.pdf"
+    }
+   ],
+   "image": "assets/jena-appnhp-card.webp",
+   "hero_image": "assets/jena-appnhp-main.webp",
+   "tile_image": "assets/jena-appnhp.webp",
+   "doc_count": 2
+  },
+  {
+   "slug": "biotin-16-dutp",
+   "name": "Biotin-16-dUTP",
+   "sku": "NU-803-BIO16",
+   "category": "Nucleotides & Nucleosides",
+   "synonyms": [
+    "Biotin-16-(5-aminoallyl)-dUTP",
+    "Biotinyl-ε-aminocaproyl-γ-aminobutyryl-5-(3-aminoallyl)-2'-deoxyuridine-5'-triphosphate, Triethylammonium salt"
+   ],
+   "options": [
+    {
+     "label": "Pack sizes",
+     "values": [
+      "200 µL (1 mM) (NU-803-BIO16-S)",
+      "5 x 200 µL (1 mM) (NU-803-BIO16-L)"
+     ]
+    }
+   ],
+   "specs": [
+    {
+     "group": "Product data",
+     "rows": [
+      [
+       "Synonyms",
+       "Biotin-16-(5-aminoallyl)-dUTP; Biotinyl-ε-aminocaproyl-γ-aminobutyryl-5-(3-aminoallyl)-2'-deoxyuridine-5'-triphosphate, Triethylammonium salt"
+      ],
+      [
+       "Molecular formula",
+       "C32H52N7O18P3S (free acid)"
+      ],
+      [
+       "Molecular weight",
+       "947.78 g/mol (free acid)"
+      ],
+      [
+       "Exact mass",
+       "947.23 g/mol (free acid)"
+      ],
+      [
+       "Purity",
+       "≥ 98 % (HPLC)"
+      ],
+      [
+       "Form",
+       "Filtered solution (30 kDa) in water"
+      ],
+      [
+       "Colour",
+       "Colorless to slightly yellow"
+      ],
+      [
+       "Concentration",
+       "1.0 mM–1.1 mM"
+      ],
+      [
+       "pH",
+       "7.5 ±0.5"
+      ],
+      [
+       "Recommended ratio",
+       "50 % Biotin-16-dUTP / 50 % dTTP for PCR and nick translation"
+      ],
+      [
+       "Spectroscopic properties",
+       "λ max 240 nm, ε 10.7 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
+      ]
+     ]
+    },
+    {
+     "group": "Shipping and storage",
+     "rows": [
+      [
+       "Shipping",
+       "Shipped on gel packs"
+      ],
+      [
+       "Storage conditions",
+       "Store at -20 °C; Short term exposure (up to 1 week cumulative) to ambient temperature possible."
+      ],
+      [
+       "Shelf life",
+       "12 months after date of delivery"
+      ],
+      [
+       "Handling",
+       "The optimal final concentration of Biotin-16-dUTP may vary depending on the application and assay conditions. For optimal product yields and high incorporation rates an individual optimization of the Biotin-16-dUTP/dTTP ratio is recommended."
+      ],
+      [
+       "Intended use",
+       "For research use only"
+      ]
+     ]
+    }
+   ],
+   "summary": "Biotin-16-dUTP is enzymatically incorporated into DNA/cDNA as a substitute for its natural counterpart dTTP. The resulting biotin-labelled DNA/cDNA probes are then detected using streptavidin conjugated with horseradish peroxidase (HRP), alkaline phosphatase (AP), a fluorescent dye or agarose/magnetic beads. A 16-atom linker attached to the C5 position of uridine ensures optimal substrate properties and labelling efficiency, and efficient detection of the biotin moiety.",
+   "applications": [
+    "Incorporation into DNA/cDNA by PCR with Taq polymerase",
+    "Incorporation into DNA/cDNA by nick translation with DNase I / DNA polymerase I",
+    "Incorporation into DNA/cDNA by primer extension with Klenow exo–",
+    "3'-end labelling of DNA/cDNA with terminal deoxynucleotidyl transferase (TdT)",
+    "Incorporation into cDNA by reverse transcription with MMLV reverse transcriptase",
+    "3'-end labelling of RNA with terminal deoxynucleotidyl transferase (TdT)"
+   ],
+   "features": [],
+   "ligands": [],
+   "contents": [],
+   "docs": [
+    {
+     "label": "Data sheet",
+     "path": "assets/docs/jena/NU-803-BIO16.0006.pdf"
+    },
+    {
+     "label": "Safety data sheet",
+     "path": "assets/docs/jena/NU-803-BIO16_MSDS.0006.pdf"
+    }
+   ],
+   "image": "assets/jena-biotin-16-dutp-card.webp",
+   "hero_image": "assets/jena-biotin-16-dutp-main.webp",
+   "tile_image": "assets/jena-biotin-16-dutp.webp",
+   "doc_count": 2
+  },
+  {
+   "slug": "quantifoil-r22-cu200-finder",
+   "name": "Quantifoil® R 2/2 on G200F1 Copper Finder Grids",
+   "sku": "X-103-CU200FG",
+   "category": "Crystallography & Cryo-EM",
+   "synonyms": [],
+   "options": [
+    {
+     "label": "Pack size",
+     "values": [
+      "100 pcs. (X-103-CU200FG)"
+     ]
+    }
+   ],
+   "specs": [
+    {
+     "group": "Product data",
+     "rows": [
+      [
+       "Film",
+       "Holey carbon (Quantifoil® R 2/2)"
+      ],
+      [
+       "Hole diameter",
+       "2 µm (circular)"
+      ],
+      [
+       "Hole spacing",
+       "2 µm in both dimensions"
+      ],
+      [
+       "Grid",
+       "G200F1 copper finder grid, 200 mesh, with indexing marks"
+      ]
+     ]
+    },
+    {
+     "group": "Shipping and storage",
+     "rows": [
+      [
+       "Shipping",
+       "Shipped at ambient temperature"
+      ],
+      [
+       "Storage conditions",
+       "Store at ambient temperature"
+      ],
+      [
+       "Intended use",
+       "For general laboratory use"
+      ]
+     ]
+    }
+   ],
+   "summary": "Quantifoil® R 2/2 carbon film with circular holes of 2 µm diameter and an interspace of 2 µm in both dimensions, applied on G200F1 copper finder grids. Indexing marks on this grid type enable easy return to the same grid position on a different instrument; a support film for biological samples in cryo-EM.",
+   "applications": [
+    "Support film for biological samples in cryo-EM techniques"
+   ],
+   "features": [],
+   "ligands": [],
+   "contents": [],
+   "docs": [
+    {
+     "label": "Data sheet",
+     "path": "assets/docs/jena/X-103-CU200FG.0001.pdf"
+    },
+    {
+     "label": "Safety data sheet",
+     "path": "assets/docs/jena/X-103-CU200FG_MSDS.0001.pdf"
+    }
+   ],
+   "image": "assets/jena-quantifoil-r22-cu200-finder-card.webp",
+   "hero_image": "assets/jena-quantifoil-r22-cu200-finder-main.webp",
+   "tile_image": "assets/jena-quantifoil-r22-cu200-finder.webp",
+   "doc_count": 2
+  },
+  {
+   "slug": "gtpgammas",
+   "name": "GTPγS",
+   "sku": "NU-412",
+   "category": "Nucleotides & Nucleosides",
+   "synonyms": [
+    "Guanosine-5'-(γ-thio)-triphosphate, Tetralithium salt",
+    "Guanosine-5'-(3-thio)-triphosphate, Guanosine-5'-(3-thiotriphosphate)"
+   ],
+   "options": [
+    {
+     "label": "Pack sizes",
+     "values": [
+      "2 mg (NU-412-2)",
+      "10 mg (NU-412-10)",
+      "20 mg (NU-412-20)"
+     ]
+    }
+   ],
+   "specs": [
+    {
+     "group": "Product data",
+     "rows": [
+      [
+       "Synonyms",
+       "Guanosine-5'-(γ-thio)-triphosphate, Tetralithium salt; Guanosine-5'-(3-thio)-triphosphate, Guanosine-5'-(3-thiotriphosphate)"
+      ],
+      [
+       "CAS number",
+       "94825-44-2"
+      ],
+      [
+       "Molecular formula",
+       "C10H16N5O13P3S (free acid)"
+      ],
+      [
+       "Molecular weight",
+       "539.25 g/mol (free acid)"
+      ],
+      [
+       "Exact mass",
+       "538.97 g/mol (free acid)"
+      ],
+      [
+       "Purity",
+       "≥ 90 % (HPLC), contains < 10 % GDP (HPLC)"
+      ],
+      [
+       "Form",
+       "Solid"
+      ],
+      [
+       "Colour",
+       "White to off-white"
+      ],
+      [
+       "Spectroscopic properties",
+       "λ max 252 nm, ε 13.7 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
+      ]
+     ]
+    },
+    {
+     "group": "Shipping and storage",
+     "rows": [
+      [
+       "Shipping",
+       "Shipped on dry ice"
+      ],
+      [
+       "Storage conditions",
+       "Store at -20 °C"
+      ],
+      [
+       "Shelf life",
+       "6 months after date of delivery"
+      ],
+      [
+       "Handling",
+       "For reasons of stability, please make sure that the pH value of a solution of this product never drops below 7.0. This can be achieved by dissolving the nucleotide in a buffer of your choice (50 - 100 mM, pH 7 - 10). Dissolve and adjust concentration photometrically."
+      ],
+      [
+       "Intended use",
+       "For research use only"
+      ]
+     ]
+    }
+   ],
+   "summary": "GTPγS (guanosine-5'-(γ-thio)-triphosphate, tetralithium salt) is a GTP analogue for G-protein studies. Applications include functional assays for GPCRs and binding assays; specific ligands include heterotrimeric and monomeric G-proteins and phosphodiesterase PDE-6.",
+   "applications": [
+    "Functional assay for GPCRs",
+    "Binding assay"
+   ],
+   "features": [],
+   "ligands": [
+    "Heterotrimeric and monomeric G-proteins",
+    "Phosphodiesterase PDE-6",
+    "Ligand for the P2Y-like receptor and for the P2Y13 receptor"
+   ],
+   "contents": [],
+   "docs": [
+    {
+     "label": "Data sheet",
+     "path": "assets/docs/jena/NU-412.0003.pdf"
+    },
+    {
+     "label": "Safety data sheet",
+     "path": "assets/docs/jena/NU-412_MSDS.0004.pdf"
+    }
+   ],
+   "image": "assets/jena-gtpgammas-card.webp",
+   "hero_image": "assets/jena-gtpgammas-main.webp",
+   "tile_image": "assets/jena-gtpgammas.webp",
+   "doc_count": 2
+  },
+  {
+   "slug": "5-eutp",
+   "name": "5-Ethynyl-UTP (5-EUTP)",
+   "sku": "CLK-T08",
+   "category": "Nucleotides & Nucleosides",
+   "synonyms": [
+    "5-Ethynyl-uridine-5'-triphosphate, Sodium salt"
+   ],
+   "options": [
+    {
+     "label": "Pack sizes",
+     "values": [
+      "10 µL (100 mM) (CLK-T08-S)",
+      "5 x 10 µL (100 mM) (CLK-T08-L)",
+      "100 µL (100 mM) (CLK-T08-XL)"
+     ]
+    }
+   ],
+   "specs": [
+    {
+     "group": "Product data",
+     "rows": [
+      [
+       "Synonyms",
+       "5-Ethynyl-uridine-5'-triphosphate, Sodium salt"
+      ],
+      [
+       "Molecular formula",
+       "C11H15N2O15P3 (free acid)"
+      ],
+      [
+       "Molecular weight",
+       "508.16 g/mol (free acid)"
+      ],
+      [
+       "Exact mass",
+       "507.97 g/mol (free acid)"
+      ],
+      [
+       "Purity",
+       "≥ 95 % (HPLC)"
+      ],
+      [
+       "Form",
+       "Solution in water"
+      ],
+      [
+       "Colour",
+       "Colorless to slightly yellow"
+      ],
+      [
+       "Concentration",
+       "100 mM–110 mM"
+      ],
+      [
+       "pH",
+       "7.5 ±0.5"
+      ],
+      [
+       "Spectroscopic properties",
+       "λ max 288 nm, ε 12.0 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
+      ]
+     ]
+    },
+    {
+     "group": "Shipping and storage",
+     "rows": [
+      [
+       "Shipping",
+       "Shipped on gel packs"
+      ],
+      [
+       "Storage conditions",
+       "Store at -20 °C; Short term exposure (up to 1 week cumulative) to ambient temperature possible."
+      ],
+      [
+       "Shelf life",
+       "12 months after date of delivery"
+      ],
+      [
+       "Intended use",
+       "For research use only"
+      ]
+     ]
+    }
+   ],
+   "summary": "5-EUTP (5-ethynyl-uridine-5'-triphosphate, sodium salt) is incorporated into RNA by T7 RNA polymerase-mediated in vitro transcription. The resulting alkyne-functionalised RNA can then be processed by Cu(I)-catalysed click chemistry: to introduce a biotin group for purification, a fluorescent group for microscopic imaging, or to crosslink the RNA to azide-functionalised biomolecules such as proteins.",
+   "applications": [
+    "Incorporation into RNA by T7 RNA polymerase-mediated in vitro transcription",
+    "Click-chemistry labelling of the RNA with biotin (via biotin azides) or fluorescent dyes (via dye azides), or crosslinking to azide-functionalised biomolecules"
+   ],
+   "features": [],
+   "ligands": [],
+   "contents": [],
+   "docs": [
+    {
+     "label": "Data sheet",
+     "path": "assets/docs/jena/CLK-T08.0009.pdf"
+    },
+    {
+     "label": "Safety data sheet",
+     "path": "assets/docs/jena/CLK-T08_MSDS.0006.pdf"
+    }
+   ],
+   "image": "assets/jena-5-eutp-card.webp",
+   "hero_image": "assets/jena-5-eutp-main.webp",
+   "tile_image": "assets/jena-5-eutp.webp",
+   "doc_count": 2
+  },
+  {
+   "slug": "appcp",
+   "name": "AppCp (AMPPCP)",
+   "sku": "NU-422",
+   "category": "Nucleotides & Nucleosides",
+   "synonyms": [
+    "(AMPPCP)",
+    "Adenosine-5'-[(β,γ)-methyleno]triphosphate, Sodium salt"
+   ],
+   "options": [
+    {
+     "label": "Pack sizes",
+     "values": [
+      "10 mg (NU-422-10)",
+      "25 mg (NU-422-25)"
+     ]
+    }
+   ],
+   "specs": [
+    {
+     "group": "Product data",
+     "rows": [
+      [
+       "Synonyms",
+       "AMPPCP; Adenosine-5'-[(β,γ)-methyleno]triphosphate, Sodium salt"
+      ],
+      [
+       "CAS number",
+       "7414-56-4"
+      ],
+      [
+       "Molecular formula",
+       "C11H18N5O12P3 (free acid)"
+      ],
+      [
+       "Molecular weight",
+       "505.21 g/mol (free acid)"
+      ],
+      [
+       "Exact mass",
+       "505.02 g/mol (free acid)"
+      ],
+      [
+       "Purity",
+       "≥ 95 % (HPLC)"
+      ],
+      [
+       "Form",
+       "Solid"
+      ],
+      [
+       "Colour",
+       "White to off-white"
+      ],
+      [
+       "Spectroscopic properties",
+       "λ max 259 nm, ε 15.4 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
+      ]
+     ]
+    },
+    {
+     "group": "Shipping and storage",
+     "rows": [
+      [
+       "Shipping",
+       "Shipped on gel packs"
+      ],
+      [
+       "Storage conditions",
+       "Store at -20 °C; Short term exposure (up to 1 week cumulative) to ambient temperature possible."
+      ],
+      [
+       "Shelf life",
+       "12 months after date of delivery"
+      ],
+      [
+       "Intended use",
+       "For research use only"
+      ]
+     ]
+    }
+   ],
+   "summary": "AppCp (AMPPCP; adenosine-5'-[(β,γ)-methyleno]triphosphate, sodium salt) is a non-hydrolysable ATP analogue. Applications include structural studies of its complexes with mevalonate diphosphate decarboxylase, folylpolyglutamate synthetase, p90 ribosomal S6 kinases and Ca2+-ATPase, and NMR studies with yeast hexokinase.",
+   "applications": [
+    "Conformational studies on complex with mevalonate diphosphate decarboxylase",
+    "Structure of the complex with folylpolyglutamate synthetase",
+    "Structure of complex with p90 ribosomal S6 kinases",
+    "Crystal structure of complex with Ca2+-ATPase",
+    "NMR-studies of complex with yeast hexokinase",
+    "Agonistic ligand, mainly for nucleoside receptor A1"
+   ],
+   "features": [],
+   "ligands": [
+    "Tubulin",
+    "Non-hydrolysable ligand for the P2X purinoreceptor"
+   ],
+   "contents": [],
+   "docs": [
+    {
+     "label": "Data sheet",
+     "path": "assets/docs/jena/NU-422.0003.pdf"
+    },
+    {
+     "label": "Safety data sheet",
+     "path": "assets/docs/jena/NU-422_MSDS.0004.pdf"
+    }
+   ],
+   "image": "assets/jena-appcp-card.webp",
+   "hero_image": "assets/jena-appcp-main.webp",
+   "tile_image": "assets/jena-appcp.webp",
+   "doc_count": 2
+  },
+  {
+   "slug": "5-edctp",
+   "name": "5-Ethynyl-dCTP (5-EdCTP)",
+   "sku": "CLK-113",
+   "category": "Nucleotides & Nucleosides",
+   "synonyms": [
+    "5-Ethynyl-2'-deoxycytidine-5'-triphosphate, Sodium salt"
+   ],
+   "options": [
+    {
+     "label": "Pack sizes",
+     "values": [
+      "10 µL (100 mM) (CLK-113-S)",
+      "5 x 10 µL (100 mM) (CLK-113-L)",
+      "100 µL (100 mM) (CLK-113-XL)"
+     ]
+    }
+   ],
+   "specs": [
+    {
+     "group": "Product data",
+     "rows": [
+      [
+       "Synonyms",
+       "5-Ethynyl-2'-deoxycytidine-5'-triphosphate, Sodium salt"
+      ],
+      [
+       "Molecular formula",
+       "C11H16N3O13P3 (free acid)"
+      ],
+      [
+       "Molecular weight",
+       "491.18 g/mol (free acid)"
+      ],
+      [
+       "Exact mass",
+       "490.99 g/mol (free acid)"
+      ],
+      [
+       "Purity",
+       "≥ 95 % (HPLC)"
+      ],
+      [
+       "Form",
+       "Solution in water"
+      ],
+      [
+       "Colour",
+       "Colorless to slightly yellow"
+      ],
+      [
+       "Concentration",
+       "100 mM–110 mM"
+      ],
+      [
+       "pH",
+       "7.5 ±0.5"
+      ],
+      [
+       "Spectroscopic properties",
+       "λ max 294 nm, ε 8.5 L mmol⁻¹ cm⁻¹ (Tris-HCl pH 7.5)"
+      ]
+     ]
+    },
+    {
+     "group": "Shipping and storage",
+     "rows": [
+      [
+       "Shipping",
+       "Shipped on gel packs"
+      ],
+      [
+       "Storage conditions",
+       "Store at -20 °C; Short term exposure (up to 1 week cumulative) to ambient temperature possible."
+      ],
+      [
+       "Shelf life",
+       "12 months after date of delivery"
+      ],
+      [
+       "Intended use",
+       "For research use only"
+      ]
+     ]
+    }
+   ],
+   "summary": "5-EdCTP (5-ethynyl-2'-deoxycytidine-5'-triphosphate, sodium salt) is an alkyne-containing nucleotide for click chemistry, supplied as a 100 mM solution in water.",
+   "applications": [],
+   "features": [],
+   "ligands": [],
+   "contents": [],
+   "docs": [
+    {
+     "label": "Data sheet",
+     "path": "assets/docs/jena/CLK-113.0002.pdf"
+    },
+    {
+     "label": "Safety data sheet",
+     "path": "assets/docs/jena/CLK-113_MSDS.0001.pdf"
+    }
+   ],
+   "image": "assets/jena-5-edctp-card.webp",
+   "hero_image": "assets/jena-5-edctp-main.webp",
+   "tile_image": "assets/jena-5-edctp.webp",
    "doc_count": 2
   }
  ]

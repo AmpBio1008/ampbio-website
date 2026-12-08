@@ -13,11 +13,19 @@
     "glp-1-7-36-amide",
     "oxytocin",
     "exendin-4",
-    "neuropeptide-y-13-36-human"
+    "neuropeptide-y-13-36-human",
+    "ghrelin-human",
+    "leuprolide",
+    "galanin-human",
+    "magainin-2",
+    "neurotensin",
+    "endothelin-1-human",
+    "kisspeptin-10",
+    "glucagon-human"
   ],
   "lead": "Ampbio is the exclusive distributor in India for Cohesion Biosciences peptides, and an authorised distributor for its antibodies and assay kits. This range opens with catalogue peptides, microplate activity assay kits and primary and secondary antibodies, from a catalogue that also covers ELISA kits, siRNA, recombinant proteins and custom peptide synthesis.",
   "meta_description": "Exclusive distributor in India for Cohesion Biosciences peptides, and authorised distributor for its antibodies and colorimetric activity assay kits.",
-  "banner_text": "Ampbio is the exclusive distributor in India for Cohesion Biosciences peptides, and an authorised distributor for its antibodies and assay kits. 14 products across catalogue peptides, microplate activity assay kits and primary and secondary antibodies.",
+  "banner_text": "Ampbio is the exclusive distributor in India for Cohesion Biosciences peptides, and an authorised distributor for its antibodies and assay kits. 22 products across catalogue peptides, microplate activity assay kits and primary and secondary antibodies.",
   "hero": {
     "image": "assets/plat-consumables.webp",
     "alt": "Reagent tubes",
@@ -707,6 +715,678 @@
       "image": "assets/cohesion-neuropeptide-y-13-36-human-card.webp",
       "hero_image": "assets/cohesion-neuropeptide-y-13-36-human-main.webp",
       "tile_image": "assets/cohesion-neuropeptide-y-13-36-human-tile.webp"
+    },
+    {
+      "slug": "ghrelin-human",
+      "name": "Ghrelin, Human",
+      "sku": "CCP1228",
+      "category": "Peptides",
+      "summary": "Human ghrelin (GHR), the endogenous ligand of the growth hormone secretagogue receptor (GHS-R), potently stimulates GH release. The Ser³ octanoyl ester turned out to be essential for generating this activity. Ghrelin plays an important role in the short-time regulation of appetite and in the long-time regulation of energy balance and glucose homeostasis. A number of studies showed that ghrelin is also involved in the regulation of gastrointestinal, cardiovascular, and immune functions as well as in bone metabolism.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP1228"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "CAS Number",
+              "258279-04-8"
+            ],
+            [
+              "Molecular Formula",
+              "C149H249N47O42"
+            ],
+            [
+              "Molecular Weight",
+              "3370.9"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "Gly-Ser-Ser (n-octanoyl)-Phe-Leu-Ser-Pro-Glu-His-Gln-Arg-Val-Gln-Gln-Arg-Lys-Glu-Ser-Lys-Lys-Pro-Pro-Ala-Lys-Leu-Gln-Pro-Arg"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP1228.pdf"
+        }
+      ],
+      "image": "assets/cohesion-ghrelin-human-card.webp",
+      "hero_image": "assets/cohesion-ghrelin-human-main.webp",
+      "tile_image": "assets/cohesion-ghrelin-human-tile.webp"
+    },
+    {
+      "slug": "leuprolide",
+      "name": "Leuprolide",
+      "sku": "CCP1287",
+      "category": "Peptides",
+      "summary": "Leuprolide, a highly active LHRH (GnRH) agonist stimulates the pituitary release of luteinizing hormone, causing an increase in testicular androgen production. Thus, leuprolide represents a safer alternative to estrogens, and may be preferred in the treatment of men with advanced prostate cancer.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP1287"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "Alternative Names",
+              "Leuprorelin"
+            ],
+            [
+              "CAS Number",
+              "53714-56-0"
+            ],
+            [
+              "Molecular Formula",
+              "C59H84N16O12"
+            ],
+            [
+              "Molecular Weight",
+              "1209.4"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "pGlu-His-Trp-Ser-Tyr-D-Leu-Leu-Arg-Pro-NHEt"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP1287.pdf"
+        }
+      ],
+      "image": "assets/cohesion-leuprolide-card.webp",
+      "hero_image": "assets/cohesion-leuprolide-main.webp",
+      "tile_image": "assets/cohesion-leuprolide-tile.webp"
+    },
+    {
+      "slug": "galanin-human",
+      "name": "Galanin, Human",
+      "sku": "CCP1214",
+      "category": "Peptides",
+      "summary": "Human galanin, a 30-amino acid non-amidated peptide, has originally been isolated from colon and pituitary. Its sequence differs from that of rat and porcine galanins by 4 and 6 amino acids in the C-terminal moiety, respectively. Synthetic human galanin is equipotent to the rat peptide in the isolated rat fundus muscle strip bioassay. Both peptides also fully activate the rat galanin receptor, indicating the importance of the conserved N-terminal portion of galanin for receptor interaction.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP1214"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "CAS Number",
+              "119418-04-1"
+            ],
+            [
+              "Molecular Formula",
+              "C139H210N42O43"
+            ],
+            [
+              "Molecular Weight",
+              "3157.44"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "Gly-Trp-Thr-Leu-Asn-Ser-Ala-Gly-Tyr-Leu-Leu-Gly-Pro-His-Ala-Val-Gly-Asn-His-Arg-Ser-Phe-Ser-Asp-Lys-Asn-Gly-Leu-Thr-Ser"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP1214.pdf"
+        }
+      ],
+      "image": "assets/cohesion-galanin-human-card.webp",
+      "hero_image": "assets/cohesion-galanin-human-main.webp",
+      "tile_image": "assets/cohesion-galanin-human-tile.webp"
+    },
+    {
+      "slug": "magainin-2",
+      "name": "Magainin 2",
+      "sku": "CCP1299",
+      "category": "Peptides",
+      "summary": "Magainin II belongs to a naturally occurring class of non-hemolytic vertebrate peptides with potent antibiotic properties, originally isolated from frog skin. At concentrations over 2 µM, it causes a change in membrane permeability and forms cation-selective channels.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP1299"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "CAS Number",
+              "108433-95-0"
+            ],
+            [
+              "Molecular Formula",
+              "C114H180N30O29S"
+            ],
+            [
+              "Molecular Weight",
+              "2466.95"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "H-Gly-Ile-Gly-Lys-Phe-Leu-His-Ser-Ala-Lys-Lys-Phe-Gly-Lys-Ala-Phe-Val-Gly-Glu-Ile-Met-Asn-Ser-OH"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP1299.pdf"
+        }
+      ],
+      "image": "assets/cohesion-magainin-2-card.webp",
+      "hero_image": "assets/cohesion-magainin-2-main.webp",
+      "tile_image": "assets/cohesion-magainin-2-tile.webp"
+    },
+    {
+      "slug": "neurotensin",
+      "name": "Neurotensin",
+      "sku": "CCP1343",
+      "category": "Peptides",
+      "summary": "Neurotensin, pGlu-Leu-Tyr-Glu-Asn-Lys-Pro-Arg-Arg-Pro-Tyr-Ile-Leu-OH, is a tridecapeptide with a wide spectrum of pharmacological effects, supplied as a synthetic lyophilised powder of > 95% purity.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP1343"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "CAS Number",
+              "55508-42-4"
+            ],
+            [
+              "Molecular Formula",
+              "C78H121N21O20"
+            ],
+            [
+              "Molecular Weight",
+              "1672.96"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "pGlu-Leu-Tyr-Glu-Asn-Lys-Pro-Arg-Arg-Pro-Tyr-Ile-Leu-OH"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP1343.pdf"
+        }
+      ],
+      "image": "assets/cohesion-neurotensin-card.webp",
+      "hero_image": "assets/cohesion-neurotensin-main.webp",
+      "tile_image": "assets/cohesion-neurotensin-tile.webp"
+    },
+    {
+      "slug": "endothelin-1-human",
+      "name": "Endothelin-1, Human",
+      "sku": "CCP1190",
+      "category": "Peptides",
+      "summary": "Endothelin-1, a 21-amino acid peptide from vascular endothelial cells of different mammalian species, is one of the most potent vasoconstrictors. ET-1 exerts a wide variety of effects on both vascular and non-vascular (e.g. heart, lung, brain) tissues.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP1190"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "Alternative Names",
+              "ET-1 (human, bovine, dog, mouse, porcine, rat)"
+            ],
+            [
+              "CAS Number",
+              "117399-94-7"
+            ],
+            [
+              "Molecular Formula",
+              "C109H159N25O32S5"
+            ],
+            [
+              "Molecular Weight",
+              "2491.95"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "H-Cys-Ser-Cys-Ser-Ser-Leu-Met-Asp-Lys-Glu-Cys-Val-Tyr-Phe-Cys-His-Leu-Asp-Ile-Ile-Trp-OH (Disulfide bridge Cys1-Cys15, Cys3-Cys11)"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP1190.pdf"
+        }
+      ],
+      "image": "assets/cohesion-endothelin-1-human-card.webp",
+      "hero_image": "assets/cohesion-endothelin-1-human-main.webp",
+      "tile_image": "assets/cohesion-endothelin-1-human-tile.webp"
+    },
+    {
+      "slug": "kisspeptin-10",
+      "name": "Kisspeptin-10",
+      "sku": "CCP2548",
+      "category": "Peptides",
+      "summary": "Kisspeptin-10, Tyr-Asn-Trp-Asn-Ser-Phe-Gly-Leu-Arg-Phe-NH2, is a synthetic C-terminally amidated peptide supplied as a lyophilised powder of > 95% purity.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP2548"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "CAS Number",
+              "374675-21-5"
+            ],
+            [
+              "Molecular Formula",
+              "C63H83N17O14"
+            ],
+            [
+              "Molecular Weight",
+              "1302.47"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "Tyr-Asn-Trp-Asn-Ser-Phe-Gly-Leu-Arg-Phe-NH2"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP2548.pdf"
+        }
+      ],
+      "image": "assets/cohesion-kisspeptin-10-card.webp",
+      "hero_image": "assets/cohesion-kisspeptin-10-main.webp",
+      "tile_image": "assets/cohesion-kisspeptin-10-tile.webp"
+    },
+    {
+      "slug": "glucagon-human",
+      "name": "Glucagon, Human",
+      "sku": "CCP1243",
+      "category": "Peptides",
+      "summary": "Glucagon is a 29 amino acid containing peptide hormone processed from proglucagon. As a counterregulatory hormone for insulin, glucagon plays a critical role in maintaining glucose homeostasis in vivo in both animals and humans. Not surprisingly, glucagon and glucagon receptor have been pursued extensively as potential targets for the therapeutic treatment of diabetes.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP1243"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "CAS Number",
+              "16941-32-5"
+            ],
+            [
+              "Molecular Formula",
+              "C153H225N43O49S"
+            ],
+            [
+              "Molecular Weight",
+              "3482.78"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "His-Ser-Gln-Gly-Thr-Phe-Thr-Ser-Asp-Tyr-Ser-Lys-Tyr-Leu-Asp-Ser-Arg-Arg-Ala-Gln-Asp-Phe-Val-Gln-Trp-Leu-Met-Asn-Thr"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP1243.pdf"
+        }
+      ],
+      "image": "assets/cohesion-glucagon-human-card.webp",
+      "hero_image": "assets/cohesion-glucagon-human-main.webp",
+      "tile_image": "assets/cohesion-glucagon-human-tile.webp"
     },
     {
       "slug": "pyruvate-carboxylase-activity-assay-kit",

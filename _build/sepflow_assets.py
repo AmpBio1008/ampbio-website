@@ -52,8 +52,12 @@ PRODUCTS = [
     ("pHValve", "ph-valve", VALVES, "product15.png"),
 ]
 
+# All 17 in the hero row, so the row is wider than any screen and no product
+# shows twice at once; pumps and valves alternate so like pictures don't bunch.
 FEATURED = ["aipure-hc", "aipure-mc", "aipilot-300", "aipilot-600", "lab-tff",
-            "fraction-collector", "chromx", "piston-pump-600-ml"]
+            "fraction-collector", "chromx", "piston-pump-600-ml", "column-valve",
+            "piston-pump-300-ml", "inlet-valve", "piston-pump-150-ml", "inject-valve",
+            "piston-pump-100-ml", "outlet-valve", "piston-pump-25-ml", "ph-valve"]
 
 # Sepflow publishes no detail page for this one - only a catalogue picture -
 # so its copy is ours and says no more than that picture shows.

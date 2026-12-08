@@ -198,6 +198,9 @@ h1.amp-hero-h1 { font-size: clamp(1.6rem, 2.6vw, 2.3rem) !important; }
   .amp-hero-strip { margin-top: 12px; --spt: 10px; --spb: 12px; gap: 8px;
     --th: clamp(50px, calc((100vh - 512px) / var(--rows)), 140px); }
 }
+/* Below 375px wide the headline would wrap to four lines; a touch smaller
+   keeps it on three, as on every other phone. */
+@media (max-width: 374px) { h1.amp-hero-h1 { font-size: 1.58rem !important; } }
 /* SE-size phones (700px tall and less): a slightly smaller headline, a tighter
    distributor panel and captions, and a compact badge. */
 @media (max-width: 620px) and (max-height: 700px) {

@@ -326,6 +326,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://amps.bio/jena/5-edc.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://amps.bio/jena/5-edctp.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://amps.bio/jena/5-edu.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -341,7 +351,27 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://amps.bio/jena/5-eutp.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://amps.bio/jena/appcp.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://amps.bio/jena/appnhp.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://amps.bio/jena/atpgammas.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://amps.bio/jena/biotin-16-dutp.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -361,7 +391,17 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://amps.bio/jena/gtpgammas.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://amps.bio/jena/quantifoil-r12-13-cu300.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://amps.bio/jena/quantifoil-r22-cu200-finder.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -391,12 +431,32 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://amps.bio/cohesion/endothelin-1-human.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://amps.bio/cohesion/exendin-4.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://amps.bio/cohesion/galanin-human.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://amps.bio/cohesion/ghrelin-human.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://amps.bio/cohesion/glp-1-7-36-amide.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://amps.bio/cohesion/glucagon-human.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -411,12 +471,32 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://amps.bio/cohesion/kisspeptin-10.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://amps.bio/cohesion/leuprolide.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://amps.bio/cohesion/magainin-2.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://amps.bio/cohesion/mouse-anti-human-igg-fab-af647.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://amps.bio/cohesion/neuropeptide-y-13-36-human.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://amps.bio/cohesion/neurotensin.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

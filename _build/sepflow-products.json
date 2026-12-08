@@ -15,7 +15,16 @@
   "lab-tff",
   "fraction-collector",
   "chromx",
-  "piston-pump-600-ml"
+  "piston-pump-600-ml",
+  "column-valve",
+  "piston-pump-300-ml",
+  "inlet-valve",
+  "piston-pump-150-ml",
+  "inject-valve",
+  "piston-pump-100-ml",
+  "outlet-valve",
+  "piston-pump-25-ml",
+  "ph-valve"
  ],
  "lead": "Ampbio is the exclusive distributor in India for Sepflow, China: automated chromatography and protein purification systems from laboratory to pilot scale, tangential flow filtration, ChromX workstation software, and the piston pumps and valve modules the systems are built from.",
  "blurb": "Ampbio is the exclusive distributor in India for Sepflow, China: 17 products spanning automated chromatography systems, tangential flow filtration, ChromX workstation software, piston pumps and valve modules.",

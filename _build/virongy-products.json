@@ -21,7 +21,12 @@
     "ebola-pseudoviral-neutralization-assay-kit",
     "hiv-neutralization-assay-kit",
     "nipah-pseudoviral-neutralization-assay-kit",
-    "rabies-neutralization-assay-kit"
+    "rabies-neutralization-assay-kit",
+    "sars-cov-2-pseudoviruses",
+    "hiv-rev-dependent-reporter-cells",
+    "infectin",
+    "exomaxed",
+    "viral-rna-and-dna-extraction-kits"
   ],
   "products": [
     {
@@ -228,7 +233,7 @@
           "file": "Pseudovirus-Lentivirus-MSDS.pdf"
         }
       ],
-      "featured": false
+      "featured": true
     },
     {
       "slug": "pseudoviruses-for-human-papillomaviridae",
@@ -2218,7 +2223,7 @@
           "file": "DNA_RNA_Extraction_Kit-MSDS.pdf"
         }
       ],
-      "featured": false
+      "featured": true
     },
     {
       "slug": "cellment-cell-attachment-enhancer",
@@ -2339,7 +2344,7 @@
           "file": "VBI-HBK-014-REV002_Infectin-Sample-Protocol.pdf"
         }
       ],
-      "featured": false
+      "featured": true
     },
     {
       "slug": "exomaxed",
@@ -2376,7 +2381,7 @@
           "file": "Virongy-Cell-Lines-MSDS.pdf"
         }
       ],
-      "featured": false
+      "featured": true
     },
     {
       "slug": "hiv-rev-dependent-reporter-cells",
@@ -2432,7 +2437,7 @@
           "file": "4.Virongy-HIV-Rev-dependent-cell-1.pdf"
         }
       ],
-      "featured": false
+      "featured": true
     },
     {
       "slug": "r8-71-hiv-rcl-positive-control-virus",

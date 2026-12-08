@@ -3,12 +3,15 @@
 Download the images for _build/jena-featured.json and save them as
 assets/jena-<slug>.webp.
 
-  python _build/fetch_jena.py               (run from the site/ directory)
+  python _build/fetch_jena.py [slug ...]    (run from the site/ directory)
 
+With slugs, only those entries are fetched; without, all of them.
 Structural formulas come as black line art on transparency, which would vanish
 on the site's navy, so they are flattened onto white and trimmed to the drawing
-with an even margin. Photos are just resized. Nothing is upscaled. An entry
-with "kind": "drawn" is drawn from its SMILES instead of downloaded.
+with an even margin; a "diagram" (line art on white) is treated the same way.
+Photos are just resized. Nothing is upscaled. An entry with "kind": "drawn" is
+drawn from its SMILES instead of downloaded; an optional "crop" [left, top,
+right, bottom] keeps only that part of the downloaded image.
 """
 import io, json, os, sys, urllib.request
 from PIL import Image, ImageChops
@@ -59,12 +62,18 @@ def draw(smiles):
 
 def main():
     data = json.load(io.open(os.path.join(HERE, "jena-featured.json"), encoding="utf-8"))
+    only = set(sys.argv[1:])
     for p in data["featured"]:
+        if only and p["slug"] not in only:
+            continue
         if p["kind"] == "drawn":
             im = flatten_structure(draw(p["smiles"]))
         else:
             im = get(p["src"])
-            im = flatten_structure(im) if p["kind"] == "structure" else im.convert("RGB")
+            if p.get("crop"):
+                im = im.crop(tuple(p["crop"]))
+            im = (flatten_structure(im) if p["kind"] in ("structure", "diagram")
+                  else im.convert("RGB"))
         if im.width > MAX_W:
             im = im.resize((MAX_W, round(im.height * MAX_W / im.width)), Image.LANCZOS)
         path = os.path.join(SITE, "assets", "jena-%s.webp" % p["slug"])
