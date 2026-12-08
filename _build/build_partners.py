@@ -17,25 +17,42 @@ from build_virongy import (HERE, AMBER, NAVY, CARD, HAIRLINE, F_HEAD, F_MONO, es
                            write, replace_block)
 
 # In the order of the hero rows: the exclusive ranges first, then Jena.
-# Status words come from the agreements: Virongy, Sepflow and Cohesion
-# exclusive, Jena authorised.
+# Status comes from the agreements. Each partner lists (kind, scope, link):
+# scope None means the whole range. Cohesion's agreement (4 Dec 2026) splits
+# it: exclusive for peptides, authorised (non-exclusive) for antibodies and
+# kits, so it appears in both groups of the hero line with its scope named.
 PARTNERS = [
     ("virongy-products.json", "Virongy Biosciences", "USA", "assets/virongy-logo.webp",
-     "Exclusive", "Pseudoviruses, neutralization assay kits, viral protein expression "
-     "vectors and transduction reagents.", "virongy.html"),
+     [("Exclusive", None, "virongy.html")],
+     "Pseudoviruses, neutralization assay kits, viral protein expression vectors and "
+     "transduction reagents.", "virongy.html"),
     ("sepflow-products.json", "Sepflow", "China", "assets/sepflow-logo.webp",
-     "Exclusive", "Chromatography and protein purification systems, ChromX software, "
-     "pumps and valve modules.", "sepflow.html"),
-    ("cohesion-products.json", "Cohesion Biosciences", "UK", "assets/cohesion-logo.webp",
-     "Exclusive", "Assay kits, primary and secondary antibodies, ELISA kits and "
-     "research reagents.", "cohesion.html"),
+     [("Exclusive", None, "sepflow.html")],
+     "Chromatography and protein purification systems, ChromX software, pumps and "
+     "valve modules.", "sepflow.html"),
+    ("cohesion-products.json", "Cohesion Biosciences", "Singapore", "assets/cohesion-logo.webp",
+     [("Exclusive", "Peptides", "cohesion.html#peptides"),
+      ("Authorised", "Antibodies & kits", "cohesion.html#assay-kits")],
+     "Catalogue peptides, colorimetric activity assay kits and primary and secondary "
+     "antibodies.", "cohesion.html"),
     ("jena-products.json", "Jena Bioscience", "Germany", "assets/jena-logo.svg",
-     "Authorised", "Nucleotides, click-chemistry nucleosides, dNTPs and Quantifoil® "
-     "cryo-EM grids.", "jena.html"),
+     [("Authorised", None, "jena.html")],
+     "Nucleotides, click-chemistry nucleosides, dNTPs and Quantifoil® cryo-EM grids.",
+     "jena.html"),
 ]
 
 
-def card(name, country, logo, kind, blurb, href, n):
+def status_lines(status):
+    """The card's status: one block per (kind, scope), the scope after a dot.
+    Exclusive in amber, authorised in grey, as in the hero line and the menu."""
+    return "".join(
+        '<span style="display:block;%scolor:%s">%s Distributor in India%s</span>'
+        % ("margin-top:6px;" if i else "", AMBER if kind == "Exclusive" else "#c4cede", kind,
+           (" &middot; %s" % esc(scope)) if scope else "")
+        for i, (kind, scope, _h) in enumerate(status))
+
+
+def card(name, country, logo, status, blurb, href, n):
     return (
         '\n        <a class="amp-platform amp-partner" href="%(href)s" style="display:flex;'
         'flex-direction:column;align-items:flex-start;gap:14px;background:%(card)s;'
@@ -46,8 +63,7 @@ def card(name, country, logo, kind, blurb, href, n):
         'box-shadow:0 0 0 1px rgba(253,157,5,0.42)"><img src="%(logo)s" alt="%(name)s" '
         'style="height:30px;width:auto;display:block"></span>\n'
         '          <span class="amp-partner-status" style="font-family:%(fm)s;font-size:0.72rem;letter-spacing:0.16em;'
-        'text-transform:uppercase;color:%(amber)s;line-height:1.5">%(kind)s Distributor '
-        'in India</span>\n'
+        'text-transform:uppercase;color:%(amber)s;line-height:1.5">%(status)s</span>\n'
         '          <span style="color:#9fabbd;font-size:0.95rem;line-height:1.6">'
         '<span style="color:#fff;font-weight:700">%(name)s</span>, %(country)s. '
         '%(blurb)s</span>\n'
@@ -55,20 +71,26 @@ def card(name, country, logo, kind, blurb, href, n):
         'font-size:0.9rem">View %(n)d products <span class="amp-arrow">&rarr;</span></span>\n'
         '        </a>' % {
             "href": href, "card": CARD, "hair": HAIRLINE, "logo": logo, "name": esc(name),
-            "fm": F_MONO, "amber": AMBER, "kind": kind, "country": country,
+            "fm": F_MONO, "amber": AMBER, "status": status_lines(status), "country": country,
             "blurb": esc(blurb), "n": n})
 
 
 def build_hero_line():
     """One line under the homepage headline naming every partner, grouped by
-    status: the exclusive ranges first in amber, then the authorised one."""
+    status: the exclusive ranges first in amber, then the authorised ones. A
+    partner whose agreement is split appears in each group, its scope named."""
     groups = []
     for kind in ("Exclusive", "Authorised"):
-        names = [(name, href) for _f, name, _c, _l, k, _b, href in PARTNERS if k == kind]
+        names = []
+        for _f, name, _c, _l, status, _b, _h in PARTNERS:
+            for k, scope, href in status:
+                if k == kind:
+                    label = ("%s %s" % (name.split()[0], scope.lower())) if scope else name
+                    names.append((label, href))
         if not names:
             continue
         links = '<span class="amp-hd-sep" aria-hidden="true">&middot;</span> '.join(
-            '<a href="%s">%s</a>' % (href, esc(name)) for name, href in names)
+            '<a href="%s">%s</a>' % (href, esc(label)) for label, href in names)
         groups.append('<span class="amp-hd-grp amp-hd-%s"><span class="amp-hd-kind">%s '
                       'Distributor in India</span><span class="amp-hd-names">%s</span></span>'
                       % (kind.lower(), kind, links))
@@ -77,12 +99,12 @@ def build_hero_line():
 
 def build_band():
     cards = []
-    for fname, name, country, logo, kind, blurb, href in PARTNERS:
+    for fname, name, country, logo, status, blurb, href in PARTNERS:
         path = os.path.join(HERE, fname)
         if not os.path.exists(path):
             continue
         n = len(json.load(io.open(path, encoding="utf-8"))["products"])
-        cards.append(card(name, country, logo, kind, blurb, href, n))
+        cards.append(card(name, country, logo, status, blurb, href, n))
     return (
         '\n  <section style="background:%(navy)s;padding:56px 0 60px">\n'
         '    <div style="max-width:1240px;margin:0 auto;padding:0 32px">\n'
@@ -94,12 +116,12 @@ def build_band():
         '        <div style="font-family:%(fm)s;font-size:0.74rem;letter-spacing:0.18em;'
         'color:#8b98ab;text-transform:uppercase">Distribution in India</div>\n'
         '      </div>\n'
-        '      <div class="amp-partners" style="display:grid;grid-template-columns:repeat(3,1fr);'
+        '      <div class="amp-partners" style="display:grid;grid-template-columns:repeat(%(cols)d,1fr);'
         'gap:20px">%(cards)s\n'
         '      </div>\n'
         '    </div>\n'
         '  </section>\n  ' % {"navy": NAVY, "fh": F_HEAD, "fm": F_MONO, "amber": AMBER,
-                              "cards": "".join(cards)})
+                              "cards": "".join(cards), "cols": len(cards)})
 
 
 def main():

@@ -18,7 +18,9 @@ Writes:
   assets/docs/cohesion/<SKU>.pdf       Cohesion's data sheet / technical manual
   _build/cohesion-products.json
 
-Where Cohesion's web page and its own data sheet disagree, the data sheet wins
+Ampbio's status (distribution agreement, 4 Dec 2026): exclusive distributor in
+India for Cohesion's peptides, authorised (non-exclusive) for antibodies and
+kits. Where Cohesion's web page and its own data sheet disagree, the data sheet wins
 and the choice is noted here: CAK1065 reads at 620 nm (data sheet, materials
 list and standard-curve axis), not the 420 nm on the web page.
 """
@@ -211,16 +213,21 @@ def main(raw):
         "source": "cohesionbio.com product pages and data sheets, read Dec 2026",
         "categories": [PEP, KIT, AB],
         "featured": FEATURED,
-        "lead": ("Ampbio is the exclusive distributor in India for Cohesion Biosciences, UK. "
+        # Status per the distribution agreement of 4 Dec 2026: exclusive for
+        # peptides, non-exclusive (authorised) for antibodies and kits.
+        "lead": ("Ampbio is the exclusive distributor in India for Cohesion Biosciences "
+                 "peptides, and an authorised distributor for its antibodies and assay kits. "
                  "This range opens with catalogue peptides, microplate activity assay kits "
                  "and primary and secondary antibodies, from a catalogue that also covers "
                  "ELISA kits, siRNA, recombinant proteins and custom peptide synthesis."),
-        "meta_description": ("Exclusive distributor in India for Cohesion Biosciences: "
-                             "catalogue peptides, colorimetric activity assay kits and "
-                             "primary and secondary antibodies for research."),
+        "meta_description": ("Exclusive distributor in India for Cohesion Biosciences "
+                             "peptides, and authorised distributor for its antibodies and "
+                             "colorimetric activity assay kits."),
         "banner_text": ("Ampbio is the exclusive distributor in India for Cohesion "
-                        "Biosciences, UK. %d products across catalogue peptides, microplate "
-                        "activity assay kits and primary and secondary antibodies." % n),
+                        "Biosciences peptides, and an authorised distributor for its "
+                        "antibodies and assay kits. %d products across catalogue peptides, "
+                        "microplate activity assay kits and primary and secondary "
+                        "antibodies." % n),
         "hero": {"image": "assets/plat-consumables.webp", "alt": "Reagent tubes",
                  "position": "70% center"},
         "products": products,

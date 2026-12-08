@@ -27,14 +27,18 @@ def status_note(kind, partner):
             % (AMBER, kind, partner))
 
 
-def row_tag(logo_src, alt, kind):
+def row_tag(logo_src, alt, kind, scope=None):
     """Badge pinned to the left end of a homepage hero row: the partner's logo
     on a light plate and Ampbio's status, so a visitor can tell whose products
-    the row carries and on what terms. The tiles scroll underneath it."""
+    the row carries and on what terms. The tiles scroll underneath it.
+    `scope` names the product line when the status covers only part of the
+    range (Cohesion: exclusive for peptides)."""
     return ('<div class="amp-row-tag"><span class="amp-row-logo"><img src="%s" alt="%s">'
             '</span><span class="amp-row-status"><span class="amp-rs-kind">%s</span> Distributor<br>'
-            'in India</span></div>'
-            % (logo_src, esc(alt), kind))
+            'in India%s</span></div>'
+            % (logo_src, esc(alt), kind,
+               ('<span class="amp-rs-scope"><span class="amp-rs-dot"> &middot; </span>%s</span>'
+                % esc(scope)) if scope else ""))
 
 
 def hero_row(tag_html, marquee_html):

@@ -166,9 +166,23 @@ def _pill(text):
 
 def _status(kind):
     """Ampbio's status with a partner, under the partner's name. Exclusive gets
-    the filled badge; authorised stays a plain line, so the two read apart."""
+    the filled badge; authorised stays a plain line, so the two read apart.
+    `kind` may also be a list of (kind, scope) when an agreement covers product
+    lines differently (Cohesion: exclusive for peptides, authorised otherwise)."""
     if not kind:
         return ""
+    if isinstance(kind, (list, tuple)):
+        out = []
+        for k, scope in kind:
+            if k == "Exclusive":
+                out.append('<span style="display:block">%s</span>'
+                           % _pill("Exclusive in India &middot; %s" % esc(scope)))
+            else:
+                out.append('<span style="display:block;margin-top:4px;font-family:%s;'
+                           'font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;'
+                           'color:#9fabbd">%s in India &middot; %s</span>'
+                           % (F_MONO, k, esc(scope)))
+        return "".join(out)
     if kind == "Exclusive":
         return '<span style="display:block">%s</span>' % _pill("Exclusive Distributor in India")
     return ('<span style="display:block;margin-top:4px;font-family:%s;font-size:0.6rem;'

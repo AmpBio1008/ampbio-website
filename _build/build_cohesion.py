@@ -11,8 +11,10 @@ Writes:
   index.html     between COHESION-HERO-STRIP markers  third row of the hero strip
   products.html  between COHESION-BANNER markers      distributor card
 
-Ampbio is the EXCLUSIVE distributor in India for Cohesion Biosciences; every
-line that says so comes from DISTRIBUTOR_LINE. The range starts with the
+Ampbio's status comes from the distribution agreement of 4 Dec 2026: the
+EXCLUSIVE distributor in India for Cohesion's peptides, and an AUTHORISED
+(non-exclusive) distributor for its antibodies and kits. Every line that says
+so comes from STATUS below; never label the whole range exclusive. The range starts with the
 products Cohesion features on its own homepage; add products to the catalogue
 and re-run to grow it. Same page template as the other ranges (pages.py).
 Nothing links to cohesionbio.com and no prices are shown. Product text is from
@@ -29,7 +31,16 @@ from build_virongy import (HERE, SITE, AMBER, F_HEAD, F_MONO, HAIRLINE, esc, rer
 from build_sepflow import spec_table, promo_banner
 
 CATALOGUE = os.path.join(HERE, "cohesion-products.json")
-DISTRIBUTOR_LINE = "Exclusive Distributor in India"
+PEPTIDES = "Peptides"
+# Status per category: the agreement makes peptides exclusive, the rest not.
+STATUS = {PEPTIDES: "Exclusive"}
+DEFAULT_STATUS = "Authorised"
+# Two lines, so neither half is ever split by a wrap: exclusive in amber,
+# authorised in grey, as everywhere else on the site.
+DISTRIBUTOR_LINE = ('Exclusive Distributor in India &middot; Peptides'
+                    '<span style="display:block;margin-top:8px;color:#c4cede">'
+                    'Authorised Distributor in India &middot; Antibodies &amp; kits</span>')
+BANNER_LINE = DISTRIBUTOR_LINE
 LOGO = "assets/cohesion-logo.webp"
 
 PARTNER = {
@@ -37,8 +48,8 @@ PARTNER = {
     "short": "Cohesion",
     "dir": "cohesion",
     "index": "cohesion.html",
-    "media_note": pages.status_note("Exclusive", "Cohesion Biosciences")
-                  + " &middot; Research use only",
+    # set per product from STATUS in build_product
+    "media_note": "",
     "manufacturer_url": None,
     "quote_lead": "Tell us the product, catalogue number and pack size you need. We will "
                   "confirm availability, lead time and pricing for delivery in India.",
@@ -141,7 +152,7 @@ def build_index(data):
     products = data["products"]
     counts = {c: sum(1 for p in products if p["category"] == c) for c in data["categories"]}
     cats = [c for c in data["categories"] if counts.get(c)]
-    title = "Cohesion Biosciences — Exclusive Distributor for India | Ampbio"
+    title = "Cohesion Biosciences in India — Exclusive Peptide Distributor | Ampbio"
     desc = data["meta_description"]
     return pages.shell(title, desc, "https://amps.bio/cohesion.html",
                        index_body(data, cats, counts), "", header, footer)
@@ -159,12 +170,16 @@ def build_product(p, data):
     if not others:
         others = [q for q in data["products"] if q is not p][:4]
 
+    kind = STATUS.get(p["category"], DEFAULT_STATUS)
+    partner = dict(PARTNER, media_note=pages.status_note(
+        kind, "Cohesion Biosciences %s" % p["category"].lower())
+        + " &middot; Research use only")
     url = "https://amps.bio/cohesion/%s.html" % p["slug"]
     page_p = dict(p, image=p["hero_image"])
     body = pages.product_body(
         page_p, detail_html(p, rel), pages.breadcrumb(p, rel, PARTNER),
         pages.prev_next(prev, nxt), rel,
-        "%sconnect.html?product=%s" % (rel, quote("%s (%s)" % (p["name"], p["sku"]))), PARTNER)
+        "%sconnect.html?product=%s" % (rel, quote("%s (%s)" % (p["name"], p["sku"]))), partner)
     body += pages.related(others, p["category"], PARTNER)
     body += pages.enquiry_band(rel, PARTNER)
     return pages.shell(
@@ -210,15 +225,14 @@ def build_hero_strip(data):
 def build_banner(data):
     """Distributor card on products.html, between Sepflow's and Jena's."""
     hero = data["hero"]
-    return promo_banner("cohesion.html", DISTRIBUTOR_LINE, badge(40, "0 0 18px"),
+    return promo_banner("cohesion.html", BANNER_LINE, badge(40, "0 0 18px"),
                         hero["image"], hero["alt"], hero["position"], data["banner_text"],
-                        "Cohesion Biosciences – Assay Kits and Antibodies")
+                        "Cohesion Biosciences – Peptides, Assay Kits and Antibodies")
 
 
 def check_cohesion(path):
     s = read(path)
-    for bad in ("cohesionbio.com", "Add to cart", "$", "USD", "Authorised Distributor in India "
-                "for Cohesion"):
+    for bad in ("cohesionbio.com", "Add to cart", "$", "USD"):
         if bad in s and not (bad == "$" and path == "index.html"):
             raise SystemExit("%s FAILED: %r must not appear" % (path, bad))
     check(path)
@@ -232,7 +246,8 @@ def main():
     for p in products:
         write("cohesion/%s.html" % p["slug"], build_product(p, data))
     write("index.html", replace_block(read("index.html"), "COHESION-HERO-STRIP", pages.hero_row(
-        pages.row_tag(LOGO, "Cohesion Biosciences", "Exclusive"), build_hero_strip(data))))
+        pages.row_tag(LOGO, "Cohesion Biosciences", STATUS[PEPTIDES], PEPTIDES),
+        build_hero_strip(data))))
     write("products.html", replace_block(read("products.html"), "COHESION-BANNER",
                                          build_banner(data)))
     for page in ["cohesion.html"] + ["cohesion/%s.html" % p["slug"] for p in products]:

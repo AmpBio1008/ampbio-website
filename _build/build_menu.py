@@ -66,8 +66,10 @@ def main():
          "Sepflow &ndash; Chromatography and Protein Purification Systems", "sepflow",
          "sepflow.html", "View the full Sepflow range", "Exclusive"),
         ("cohesion-products.json", "Cohesion Biosciences",
-         "Cohesion Biosciences &ndash; Assay Kits and Antibodies", "cohesion",
-         "cohesion.html", "View the full Cohesion range", "Exclusive"),
+         "Cohesion Biosciences &ndash; Peptides, Assay Kits and Antibodies", "cohesion",
+         "cohesion.html", "View the full Cohesion range",
+         # agreement of 4 Dec 2026: exclusive for peptides only
+         [("Exclusive", "Peptides"), ("Authorised", "Antibodies & kits")]),
         ("jena-products.json", "Jena Bioscience",
          "Jena Bioscience &ndash; Nucleotides, Nucleosides and Cryo-EM Grids", "jena",
          "jena.html", "View the full Jena Bioscience range", "Authorised"),
