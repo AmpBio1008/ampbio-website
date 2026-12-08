@@ -462,8 +462,10 @@ ROOT_URLS = [("", "1.0"), ("products.html", "0.9"), ("virongy.html", "0.9"),
 def write_sitemap(data):
     urls = list(ROOT_URLS) + [("virongy/%s.html" % p["slug"], "0.7")
                               for p in data["products"]]
-    # The other partner ranges (build_jena.py, build_sepflow.py), whichever runs last
-    for folder in ("jena", "sepflow"):
+    # The other partner ranges (build_sepflow.py, build_cohesion.py, build_jena.py),
+    # whichever runs last. Each is inserted straight after virongy.html, so they
+    # are listed in reverse: the sitemap then reads Sepflow, Cohesion, Jena.
+    for folder in ("jena", "cohesion", "sepflow"):
         d = os.path.join(SITE, folder)
         if os.path.isdir(d):
             urls.insert(urls.index(("virongy.html", "0.9")) + 1, (folder + ".html", "0.9"))

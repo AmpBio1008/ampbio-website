@@ -1,0 +1,1449 @@
+{
+  "source": "cohesionbio.com product pages and data sheets, read Dec 2026",
+  "categories": [
+    "Peptides",
+    "Assay Kits",
+    "Antibodies"
+  ],
+  "featured": [
+    "beta-amyloid-1-42-human",
+    "substance-p",
+    "bradykinin",
+    "angiotensin-ii-human",
+    "glp-1-7-36-amide",
+    "oxytocin",
+    "exendin-4",
+    "neuropeptide-y-13-36-human"
+  ],
+  "lead": "Ampbio is the exclusive distributor in India for Cohesion Biosciences, UK. This range opens with catalogue peptides, microplate activity assay kits and primary and secondary antibodies, from a catalogue that also covers ELISA kits, siRNA, recombinant proteins and custom peptide synthesis.",
+  "meta_description": "Exclusive distributor in India for Cohesion Biosciences: catalogue peptides, colorimetric activity assay kits and primary and secondary antibodies for research.",
+  "banner_text": "Ampbio is the exclusive distributor in India for Cohesion Biosciences, UK. 14 products across catalogue peptides, microplate activity assay kits and primary and secondary antibodies.",
+  "hero": {
+    "image": "assets/plat-consumables.webp",
+    "alt": "Reagent tubes",
+    "position": "70% center"
+  },
+  "products": [
+    {
+      "slug": "beta-amyloid-1-42-human",
+      "name": "Beta-Amyloid (1-42), Human",
+      "sku": "CCP1100",
+      "category": "Peptides",
+      "summary": "Aβ 1-42, 42-residue fragment of amyloid precursor protein, has been found to be a major constituent of the senile plaques formed in the brains of patients with Alzheimer's disease and late Down's syndrome. Aβ 1-42 readily forms neurotoxic oligomers at physiological pH. The sequence corresponds to the human, bovine, canine, feline, ovine, guinea pig, and rabbit Aβ42 peptide. The peptide has been used to detect amyloid β-protein multimers in the cerebrospinal fluid of Alzheimer's disease patients through fluorescence correlation spectroscopy.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP1100"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "Alternative Names",
+              "Aβ42"
+            ],
+            [
+              "CAS Number",
+              "107761-42-2"
+            ],
+            [
+              "Molecular Formula",
+              "C203H311N55O60S"
+            ],
+            [
+              "Molecular Weight",
+              "4514.14"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "H-Asp-Ala-Glu-Phe-Arg-His-Asp-Ser-Gly-Tyr-Glu-Val-His-His-Gln-Lys-Leu-Val-Phe-Phe-Ala-Glu-Asp-Val-Gly-Ser-Asn-Lys-Gly-Ala-Ile-Ile-Gly-Leu-Met-Val-Gly-Gly-Val-Val-Ile-Ala-OH"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP1100.pdf"
+        }
+      ],
+      "image": "assets/cohesion-beta-amyloid-1-42-human-card.webp",
+      "hero_image": "assets/cohesion-beta-amyloid-1-42-human-main.webp",
+      "tile_image": "assets/cohesion-beta-amyloid-1-42-human-tile.webp"
+    },
+    {
+      "slug": "substance-p",
+      "name": "Substance P",
+      "sku": "CCP1434",
+      "category": "Peptides",
+      "summary": "Sensory neuropeptide and inflammatory mediator involved in pain transmission.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP1434"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "CAS Number",
+              "33507-63-0"
+            ],
+            [
+              "Molecular Formula",
+              "C63H98N18O13S"
+            ],
+            [
+              "Molecular Weight",
+              "1347.66"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "H-Arg-Pro-Lys-Pro-Gln-Gln-Phe-Phe-Gly-Leu-Met-NH2"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP1434.pdf"
+        }
+      ],
+      "image": "assets/cohesion-substance-p-card.webp",
+      "hero_image": "assets/cohesion-substance-p-main.webp",
+      "tile_image": "assets/cohesion-substance-p-tile.webp"
+    },
+    {
+      "slug": "bradykinin",
+      "name": "Bradykinin",
+      "sku": "CCP1122",
+      "category": "Peptides",
+      "summary": "The pharmacological properties of bradykinin include smooth muscle contraction, vasodilation and hypotension. Bradykinin increases capillary permeability together with edema formation and induction of pain. Bradykinin induces bronchoconstriction in asthmatic subjects and symptoms of rhinitis in nasal provocation.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP1122"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "Alternative Names",
+              "BK, Kallidin I, Kallidin-9, BRS-640"
+            ],
+            [
+              "CAS Number",
+              "58-82-2"
+            ],
+            [
+              "Molecular Formula",
+              "C50H73N15O11"
+            ],
+            [
+              "Molecular Weight",
+              "1060.22"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "Arg-Pro-Pro-Gly-Phe-Ser-Pro-Phe-Arg"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP1122.pdf"
+        }
+      ],
+      "image": "assets/cohesion-bradykinin-card.webp",
+      "hero_image": "assets/cohesion-bradykinin-main.webp",
+      "tile_image": "assets/cohesion-bradykinin-tile.webp"
+    },
+    {
+      "slug": "angiotensin-ii-human",
+      "name": "Angiotensin II, Human",
+      "sku": "CCP1078",
+      "category": "Peptides",
+      "summary": "Angiotensin II, DRVYIHPF, is the major biologically active component of the renin-angiotensin system. Its activities include the regulation of blood pressure, salt and water balance, and vascular tonus. Ang II stimulates various enzymes such as NADPH oxidase. Ang II is often used as a model compound in the development and evaluation of analytical methods for peptides and proteins (e.g. MS).",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP1078"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "Alternative Names",
+              "Ang II"
+            ],
+            [
+              "CAS Number",
+              "4474-91-3"
+            ],
+            [
+              "Molecular Formula",
+              "C50H71N13O12"
+            ],
+            [
+              "Molecular Weight",
+              "1046.19"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "Asp-Arg-Val-Tyr-Ile-His-Pro-Phe"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP1078.pdf"
+        }
+      ],
+      "image": "assets/cohesion-angiotensin-ii-human-card.webp",
+      "hero_image": "assets/cohesion-angiotensin-ii-human-main.webp",
+      "tile_image": "assets/cohesion-angiotensin-ii-human-tile.webp"
+    },
+    {
+      "slug": "glp-1-7-36-amide",
+      "name": "GLP-1 (7-36) Amide, Human, Mouse, Rat, Bovine, Guinea Pig",
+      "sku": "CCP1238",
+      "category": "Peptides",
+      "summary": "GLP-1 (7-36) amide is secreted from the lower small intestine and shows a strong insulinotropic effect. GLP-1 (7-36) amide is considered as the most important incretin hormone. Its action is mediated by receptors expressed by the endocrine pancreatic B-cells. Considerable interest has focused on the development of this peptide as a therapeutic strategy for non-insulin-dependent (type 2 ) diabetes mellitus and associated neuropathy.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP1238"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "Alternative Names",
+              "Glucagon-Like Peptide 1 (7-36) amide (human, bovine, guinea pig, mouse, rat), Preproglucagon (98-127) amide (human, bovine, guinea pig, mouse, rat), Proglucagon (78-107) amide (human, bovine, guinea pig, mouse, rat)"
+            ],
+            [
+              "CAS Number",
+              "107444-51-9"
+            ],
+            [
+              "Molecular Formula",
+              "C149H226N40O45"
+            ],
+            [
+              "Molecular Weight",
+              "3297.7"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "H-His-Ala-Glu-Gly-Thr-Phe-Thr-Ser-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys-Glu-Phe-Ile-Ala-Trp-Leu-Val-Lys-Gly-Arg-NH2"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP1238.pdf"
+        }
+      ],
+      "image": "assets/cohesion-glp-1-7-36-amide-card.webp",
+      "hero_image": "assets/cohesion-glp-1-7-36-amide-main.webp",
+      "tile_image": "assets/cohesion-glp-1-7-36-amide-tile.webp"
+    },
+    {
+      "slug": "oxytocin",
+      "name": "Oxytocin",
+      "sku": "CCP1365",
+      "category": "Peptides",
+      "summary": "Oxytocin (OXT) is used to assist during labor to stimulate contractions of the uterus and mammary glands for milk letdown. Endogenous oxytocin also plays an important role in social behavior.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP1365"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "Alternative Names",
+              "OXT"
+            ],
+            [
+              "CAS Number",
+              "50-56-6"
+            ],
+            [
+              "Molecular Formula",
+              "C43H66N12O12S2"
+            ],
+            [
+              "Molecular Weight",
+              "1007.2"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "Cys-Tyr-Ile-Gln-Asn-Cys-Pro-Leu-Gly-NH2 (Disulfide bridge Cys1-Cys6)"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP1365.pdf"
+        }
+      ],
+      "image": "assets/cohesion-oxytocin-card.webp",
+      "hero_image": "assets/cohesion-oxytocin-main.webp",
+      "tile_image": "assets/cohesion-oxytocin-tile.webp"
+    },
+    {
+      "slug": "exendin-4",
+      "name": "Exendin-4",
+      "sku": "CCP1201",
+      "category": "Peptides",
+      "summary": "Exendin-4 (exenatide), originally isolated from Heloderma suspectum venom, differs from exendin-3 by only 2 N-terminal amino acid substitutions. This polypeptide causes an increase in acinar cAMP without stimulating amylase release. Exendin-4 and glucagon-like peptide 1 (7-36) amide bind with similar affinity to the glucagon-like peptide 1 receptor. Moreover, exendin-4 is also considered for clinical use in the treatment of type 2 diabetes.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP1201"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "CAS Number",
+              "141758-74-9"
+            ],
+            [
+              "Molecular Formula",
+              "C184H282N50O60S"
+            ],
+            [
+              "Molecular Weight",
+              "4186.03"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "H-His-Gly-Glu-Gly-Thr-Phe-Thr-Ser-Asp-Leu-Ser-Lys-Gln-Met-Glu-Glu-Glu-Ala-Val-Arg-Leu-Phe-Ile-Glu-Trp-Leu-Lys-Asn-Gly-Gly-Pro-Ser-Ser-Gly-Ala-Pro-Pro-Pro-Ser-NH2"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP1201.pdf"
+        }
+      ],
+      "image": "assets/cohesion-exendin-4-card.webp",
+      "hero_image": "assets/cohesion-exendin-4-main.webp",
+      "tile_image": "assets/cohesion-exendin-4-tile.webp"
+    },
+    {
+      "slug": "neuropeptide-y-13-36-human",
+      "name": "Neuropeptide Y (13-36), Human",
+      "sku": "CCP1339",
+      "category": "Peptides",
+      "summary": "Neuropeptide Y (13-36), human, is a synthetic C-terminal fragment of neuropeptide Y, residues 13 to 36, supplied as a lyophilised powder of > 95% purity.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Product data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CCP1339"
+            ],
+            [
+              "Source",
+              "Synthetic"
+            ],
+            [
+              "Form",
+              "Lyophilized powder"
+            ],
+            [
+              "CAS Number",
+              "122341-40-6"
+            ],
+            [
+              "Molecular Formula",
+              "C134H207N41O36S"
+            ],
+            [
+              "Molecular Weight",
+              "3000.46"
+            ],
+            [
+              "Purity",
+              "> 95%"
+            ],
+            [
+              "Chemical Structure",
+              "H-Pro-Ala-Glu-Asp-Met-Ala-Arg-Tyr-Tyr-Ser-Ala-Leu-Arg-His-Tyr-Ile-Asn-Leu-Ile-Thr-Arg-Gln-Arg-Tyr-NH2"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Store at -20°C for one year."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "1 mg",
+            "5 mg",
+            "10 mg"
+          ]
+        }
+      ],
+      "publications": [],
+      "picture_caption": "Chemical structure",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CCP1339.pdf"
+        }
+      ],
+      "image": "assets/cohesion-neuropeptide-y-13-36-human-card.webp",
+      "hero_image": "assets/cohesion-neuropeptide-y-13-36-human-main.webp",
+      "tile_image": "assets/cohesion-neuropeptide-y-13-36-human-tile.webp"
+    },
+    {
+      "slug": "pyruvate-carboxylase-activity-assay-kit",
+      "name": "Pyruvate Carboxylase Activity Colorimetric Microplate Assay Kit",
+      "sku": "CAK1262",
+      "category": "Assay Kits",
+      "summary": "Pyruvate carboxylase (EC 6.4.1.1) catalyzes the carboxylation of pyruvate to oxaloacetate, which is the precursor for the biosynthesis of many C4 intermediates and is used in gluconeogenesis, biosynthesis of amino acids, and fat metabolism. Pyruvate Carboxylase Activity Colorimetric Microplate Assay Kit provides a simple and direct procedure for measuring pyruvate carboxylase levels in a variety of samples. The formation of oxaloacetate is monitored spectrophotometrically in a malate dehydrogenase coupled system. The reaction velocity is measured as a decrease in A450 resulting from the oxidation of NADH.",
+      "features": [],
+      "applications": [],
+      "contents": [
+        "96-Well Microplate – 1 plate",
+        "Assay Buffer – 30 ml x 4 (store at 4 °C)",
+        "Diluent – 20 ml x 1 (store at 4 °C)",
+        "Enzyme – Powder x 1 (store at -20 °C)",
+        "Substrate – Powder x 1 (store at -20 °C)",
+        "Dye Reagent A – Powder x 1 (store at 4 °C)",
+        "Dye Reagent B – 1 ml x 1 (store at 4 °C)",
+        "Standard – Powder x 1 (store at -20 °C)",
+        "Technical Manual – 1 Manual"
+      ],
+      "specs": [
+        {
+          "group": "Assay data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CAK1262"
+            ],
+            [
+              "Alternative Names",
+              "pyruvic carboxylase"
+            ],
+            [
+              "CAS Number",
+              "9014-19-1"
+            ],
+            [
+              "Detection Method",
+              "Colorimetric"
+            ],
+            [
+              "Detection Range",
+              "4 μmol/L - 400 μmol/L"
+            ],
+            [
+              "Sample Types",
+              "Urine, Serum, Plasma, Tissue extracts, Cell lysate, Cell culture media, Other biological fluids"
+            ],
+            [
+              "Platform",
+              "Microplate reader 450 nm"
+            ]
+          ]
+        },
+        {
+          "group": "Also required (not supplied)",
+          "rows": [
+            [
+              "Equipment and materials",
+              "Microplate reader to read absorbance at 450 nm; Distilled water; Pipettor, multi-channel pipettor; Pipette tips; Mortar; Centrifuge; Timer; Ice"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped and store at 4°C for 6 months."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "100 Assays"
+          ]
+        }
+      ],
+      "publications": [
+        {
+          "title": "Anemoside B4, a new pyruvate carboxylase inhibitor, alleviates colitis by reprogramming macrophage function",
+          "pmid": "38157008"
+        },
+        {
+          "title": "Metabolic rewiring promotes anti-inflammatory effects of glucocorticoids",
+          "pmid": "38600378"
+        },
+        {
+          "title": "Discovery of a New Anti-Inflammatory Agent from Anemoside B4 Derivatives and Its Therapeutic Effect on Colitis by Targeting Pyruvate Carboxylase",
+          "pmid": "38687956"
+        }
+      ],
+      "picture_caption": "Representative standard curve",
+      "docs": [
+        {
+          "label": "Technical manual",
+          "path": "assets/docs/cohesion/CAK1262.pdf"
+        }
+      ],
+      "image": "assets/cohesion-pyruvate-carboxylase-activity-assay-kit-card.webp",
+      "hero_image": "assets/cohesion-pyruvate-carboxylase-activity-assay-kit-main.webp",
+      "tile_image": "assets/cohesion-pyruvate-carboxylase-activity-assay-kit-tile.webp"
+    },
+    {
+      "slug": "glutamine-synthetase-activity-assay-kit",
+      "name": "Glutamine Synthetase Activity Colorimetric Microplate Assay Kit",
+      "sku": "CAK1021",
+      "category": "Assay Kits",
+      "summary": "Glutamine Synthetase Activity Colorimetric Microplate Assay Kit is a sensitive assay for determining Glutamine Synthetase activity in various samples. Glutamine Synthetase activity is determined by NADH decomposition rate. The reaction products can be measured at a colorimetric readout at 450 nm.",
+      "features": [],
+      "applications": [],
+      "contents": [
+        "96-Well Microplate – 1 plate",
+        "Assay Buffer – 30 ml x 4 (store at 4 °C)",
+        "Substrate I – 8 ml x 1 (store at 4 °C)",
+        "Substrate II – Powder x 1 (store at -20 °C, keep in dark)",
+        "Substrate II Diluent – 1 ml x 1 (store at 4 °C)",
+        "Coenzyme – Powder x 1 (store at -20 °C, keep in dark)",
+        "Enzyme – Powder x 1 (store at -20 °C)",
+        "Enzyme Diluent – 5 ml x 1 (store at 4 °C)",
+        "Dye Reagent A – Powder x 1 (store at 4 °C, keep in dark)",
+        "Dye Reagent B – 1 ml x 1 (store at 4 °C, keep in dark)",
+        "Standard – Powder x 1 (store at -20 °C)",
+        "Positive Control – Powder x 1 (store at -20 °C)",
+        "Technical Manual – 1 Manual"
+      ],
+      "specs": [
+        {
+          "group": "Assay data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CAK1021"
+            ],
+            [
+              "Alternative Names",
+              "EC 6.3.1.2; Glutamate-ammonia ligase; Glutamine synthetase; GS"
+            ],
+            [
+              "CAS Number",
+              "9023-70-5"
+            ],
+            [
+              "Detection Method",
+              "Colorimetric"
+            ],
+            [
+              "Detection Range",
+              "4 μmol/L - 400 μmol/L"
+            ],
+            [
+              "Sample Types",
+              "Tissue extracts, Cell lysate"
+            ],
+            [
+              "Platform",
+              "Microplate reader 450 nm"
+            ]
+          ]
+        },
+        {
+          "group": "Also required (not supplied)",
+          "rows": [
+            [
+              "Equipment and materials",
+              "Microplate reader to read absorbance at 450 nm; Distilled water; Pipettor, multi-channel pipettor; Pipette tips; Mortar; Ice; Centrifuge; Timer"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped and store at 4°C for 6 months."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "100 Assays"
+          ]
+        }
+      ],
+      "publications": [
+        {
+          "title": "Macrophage-derived glutamine boosts satellite cells and muscle regeneration",
+          "pmid": "33116312"
+        },
+        {
+          "title": "The heme synthesis-export system regulates the tricarboxylic acid cycle flux and oxidative phosphorylation",
+          "pmid": "34133926"
+        },
+        {
+          "title": "FMRP-related retinal phenotypes: Evidence of glutamate-glutamine metabolic cycle impairment",
+          "pmid": "36067823"
+        },
+        {
+          "title": "TFEB inhibition induces melanoma shut-down by blocking the cell cycle and rewiring metabolism",
+          "pmid": "37160873"
+        },
+        {
+          "title": "DNA-Encoded Glutamine Synthetase Enzyme as Ammonia-Lowering Therapeutic for Hyperammonemia",
+          "pmid": "32907467"
+        }
+      ],
+      "picture_caption": "Positive control in a 96-well plate assay",
+      "docs": [
+        {
+          "label": "Technical manual",
+          "path": "assets/docs/cohesion/CAK1021.pdf"
+        }
+      ],
+      "image": "assets/cohesion-glutamine-synthetase-activity-assay-kit-card.webp",
+      "hero_image": "assets/cohesion-glutamine-synthetase-activity-assay-kit-main.webp",
+      "tile_image": "assets/cohesion-glutamine-synthetase-activity-assay-kit-tile.webp"
+    },
+    {
+      "slug": "glutaminase-activity-assay-kit",
+      "name": "Glutaminase Activity Colorimetric Microplate Assay Kit",
+      "sku": "CAK1065",
+      "category": "Assay Kits",
+      "summary": "Glutaminase Activity Colorimetric Microplate Assay Kit is a sensitive assay for determining glutaminase activity in various samples. The assay is initiated with the enzymatic hydrolysis of glutamine by GLS. The enzyme catalysed reaction products can be measured at a colorimetric readout at 620 nm.",
+      "features": [],
+      "applications": [],
+      "contents": [
+        "96-Well Microplate – 1 plate",
+        "Assay Buffer – 30 ml x 4 (store at 4 °C)",
+        "Substrate – Powder x 1 (store at 4 °C)",
+        "Stop Solution – 30 ml x 1 (store at RT)",
+        "Reaction Buffer – 2 ml x 1 (store at RT)",
+        "Dye Reagent I – Powder x 2 (store at 4 °C)",
+        "Dye Reagent II – Powder x 2 (store at 4 °C)",
+        "Dye Reagent II Diluent – 1 ml x 1 (store at 4 °C)",
+        "Standard (1mmol/L) – 1 ml x 1 (store at 4 °C)",
+        "Positive Control – Powder x 1 (store at 4 °C)",
+        "Technical Manual – 1 Manual"
+      ],
+      "specs": [
+        {
+          "group": "Assay data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CAK1065"
+            ],
+            [
+              "Alternative Names",
+              "EC 3.5.1.2; Glutaminase; L-glutamine amidohydrolase"
+            ],
+            [
+              "CAS Number",
+              "9001-47-2"
+            ],
+            [
+              "Detection Method",
+              "Colorimetric"
+            ],
+            [
+              "Detection Range",
+              "0.01 mmol/L - 1 mmol/L"
+            ],
+            [
+              "Sample Types",
+              "Tissue extracts, Cell lysate"
+            ],
+            [
+              "Platform",
+              "Microplate reader 620 nm"
+            ]
+          ]
+        },
+        {
+          "group": "Also required (not supplied)",
+          "rows": [
+            [
+              "Equipment and materials",
+              "Microplate reader to read absorbance at 620 nm; Distilled water; Pipettor; Pipette tips; Mortar; Centrifuge; Timer; Ice"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped and store at 4°C for 6 months."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "100 Assays"
+          ]
+        }
+      ],
+      "publications": [
+        {
+          "title": "Coordinated Activities of Multiple Myc-Dependent and Myc-Independent Biosynthetic Pathways in Hepatoblastoma",
+          "pmid": "27738108"
+        },
+        {
+          "title": "Hepatitis C virus infection triggers a tumor-like glutamine metabolism",
+          "pmid": "27863447"
+        },
+        {
+          "title": "Tumor-Stroma Mechanics Coordinate Amino Acid Availability to Sustain Tumor Growth and Malignancy",
+          "pmid": "30293773"
+        },
+        {
+          "title": "Memory CD8+ T Cells Balance Pro-and Anti-inflammatory Activity by Reprogramming Cellular Acetate Handling at Sites of Infection",
+          "pmid": "32738204"
+        },
+        {
+          "title": "A Licorice Roots Extract Induces Apoptosis and Cell Cycle Arrest and Improves Metabolism via Regulating MiRNAs in Liver Cancer Cells",
+          "pmid": "32578448"
+        },
+        {
+          "title": "Simultaneous Pharmacologic Inhibition of Yes‐Associated Protein 1 and Glutaminase 1 via Inhaled Poly(Lactic‐co‐Glycolic) Acid–Encapsulated Microparticles Improves Pulmonary Hypertension",
+          "pmid": "34056915"
+        },
+        {
+          "title": "Mechano-induced cell metabolism promotes microtubule glutamylation to force metastasis",
+          "pmid": "34102109"
+        },
+        {
+          "title": "Specificity Protein 1-Mediated Promotion of CXCL12 Advances Endothelial Cell Metabolism and Proliferation in Pulmonary Hypertension",
+          "pmid": "36670936"
+        },
+        {
+          "title": "A Proposed Association between Improving Energy Metabolism of HepG2 Cells by Plant Extracts and Increasing Their Sensitivity to Doxorubicin",
+          "pmid": "36851057"
+        },
+        {
+          "title": "Norovirus NS1/2 protein increases glutaminolysis for efficient viral replication",
+          "pmid": "38187600"
+        }
+      ],
+      "picture_caption": "Representative standard curve",
+      "docs": [
+        {
+          "label": "Technical manual",
+          "path": "assets/docs/cohesion/CAK1065.pdf"
+        }
+      ],
+      "image": "assets/cohesion-glutaminase-activity-assay-kit-card.webp",
+      "hero_image": "assets/cohesion-glutaminase-activity-assay-kit-main.webp",
+      "tile_image": "assets/cohesion-glutaminase-activity-assay-kit-tile.webp"
+    },
+    {
+      "slug": "anti-bcl2-rabbit-mab",
+      "name": "Recombinant Anti-BCL2 Rabbit mAb",
+      "sku": "CMA1199",
+      "category": "Antibodies",
+      "summary": "Recombinant rabbit monoclonal antibody to BCL2 (apoptosis regulator Bcl-2). It recognises endogenous levels of BCL2 protein in human, mouse and rat samples and is validated for western blot, immunohistochemistry and immunofluorescence / immunocytochemistry.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Antibody data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CMA1199"
+            ],
+            [
+              "Host",
+              "Rabbit"
+            ],
+            [
+              "Reactivity",
+              "Human, Mouse, Rat"
+            ],
+            [
+              "Applications",
+              "Western blot, Immunohistochemistry, Immunofluorescence / immunocytochemistry"
+            ],
+            [
+              "Immunogen",
+              "KLH-conjugated synthetic peptide encompassing a sequence within the center region of human BCL2. The exact sequence is proprietary."
+            ],
+            [
+              "Purification",
+              "This antibody is purified through a protein G column."
+            ],
+            [
+              "Specificity",
+              "Recognizes endogenous levels of BCL2 protein."
+            ],
+            [
+              "Clonality",
+              "Monoclonal"
+            ],
+            [
+              "Form",
+              "Liquid in PBS, pH 7.4, containing 50% glycerol, 0.05% BSA and 0.01% sodium azide."
+            ],
+            [
+              "Dilution",
+              "WB (1/1000 - 1/3000), IH (1/100 - 1/300), IF/IC (1/100 - 1/300)"
+            ],
+            [
+              "Alternative Names",
+              "Apoptosis regulator Bcl-2"
+            ]
+          ]
+        },
+        {
+          "group": "Gene and protein IDs",
+          "rows": [
+            [
+              "Gene Symbol",
+              "BCL2"
+            ],
+            [
+              "Entrez Gene (Human)",
+              "596"
+            ],
+            [
+              "Entrez Gene (Mouse)",
+              "12043"
+            ],
+            [
+              "Entrez Gene (Rat)",
+              "24224"
+            ],
+            [
+              "SwissProt (Human)",
+              "P10415"
+            ],
+            [
+              "SwissProt (Mouse)",
+              "P10417"
+            ],
+            [
+              "SwissProt (Rat)",
+              "P49950"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Upon delivery aliquot and store at -20°C for one year. Avoid freeze/thaw cycles."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "200 μl",
+            "100 μl",
+            "50 μl",
+            "30 μl"
+          ]
+        }
+      ],
+      "publications": [
+        {
+          "title": "Lnc-THAP7-AS1 suppresses the ovarian cancer progression by targeting miR-92b-5p/fatty acid 2-hydroxylase signal axis",
+          "pmid": "40876104"
+        }
+      ],
+      "picture_caption": "Immunofluorescence of BCL2 in HepG2 cells",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CMA1199.pdf"
+        }
+      ],
+      "image": "assets/cohesion-anti-bcl2-rabbit-mab-card.webp",
+      "hero_image": "assets/cohesion-anti-bcl2-rabbit-mab-main.webp",
+      "tile_image": "assets/cohesion-anti-bcl2-rabbit-mab-tile.webp"
+    },
+    {
+      "slug": "anti-netrin-1-antibody",
+      "name": "Anti-Netrin 1 Antibody",
+      "sku": "CPA2389",
+      "category": "Antibodies",
+      "summary": "Rabbit polyclonal antibody to Netrin 1, raised against a synthetic peptide from the C-terminal region of human Netrin 1 and purified by immunogen affinity chromatography. It recognises endogenous levels of Netrin 1 in human, mouse and monkey samples, for western blot and immunohistochemistry.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Antibody data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CPA2389"
+            ],
+            [
+              "Host",
+              "Rabbit"
+            ],
+            [
+              "Reactivity",
+              "Human, Mouse, Monkey"
+            ],
+            [
+              "Applications",
+              "Western blot, Immunohistochemistry"
+            ],
+            [
+              "Immunogen",
+              "KLH-conjugated synthetic peptide encompassing a sequence within the C-term region of human Netrin 1. The exact sequence is proprietary."
+            ],
+            [
+              "Purification",
+              "The antibody was purified by immunogen affinity chromatography."
+            ],
+            [
+              "Specificity",
+              "Recognizes endogenous levels of Netrin 1 protein."
+            ],
+            [
+              "Clonality",
+              "Polyclonal"
+            ],
+            [
+              "Form",
+              "Liquid in 0.42% Potassium phosphate, 0.87% Sodium chloride, pH 7.3, 30% glycerol, and 0.01% sodium azide."
+            ],
+            [
+              "Dilution",
+              "WB (1/500 - 1/1000), IH (1/100 - 1/200)"
+            ],
+            [
+              "Alternative Names",
+              "NTN1L; Netrin-1; Epididymis tissue protein Li 131P"
+            ]
+          ]
+        },
+        {
+          "group": "Gene and protein IDs",
+          "rows": [
+            [
+              "Gene Symbol",
+              "NTN1"
+            ],
+            [
+              "Entrez Gene (Human)",
+              "9423"
+            ],
+            [
+              "Entrez Gene (Mouse)",
+              "18208"
+            ],
+            [
+              "SwissProt (Human)",
+              "O95631"
+            ],
+            [
+              "SwissProt (Mouse)",
+              "O09118"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Upon delivery aliquot and store at -20°C for one year. Avoid freeze/thaw cycles."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "200 μl",
+            "100 μl",
+            "30 μl",
+            "50 μl"
+          ]
+        }
+      ],
+      "publications": [
+        {
+          "title": "Netrin-1 blockade inhibits tumour growth and EMT features in endometrial cancer",
+          "pmid": "37532934"
+        }
+      ],
+      "picture_caption": "Immunohistochemistry of Netrin 1 in human brain",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CPA2389.pdf"
+        }
+      ],
+      "image": "assets/cohesion-anti-netrin-1-antibody-card.webp",
+      "hero_image": "assets/cohesion-anti-netrin-1-antibody-main.webp",
+      "tile_image": "assets/cohesion-anti-netrin-1-antibody-tile.webp"
+    },
+    {
+      "slug": "mouse-anti-human-igg-fab-af647",
+      "name": "Mouse Anti-Human IgG Fab - AcalephFluor647",
+      "sku": "CSA3835",
+      "category": "Antibodies",
+      "summary": "Mouse monoclonal secondary antibody to human IgG Fab, labelled with AcalephFluor647 (Ex/Em 650/665 nm). It reacts specifically with human IgG1 Fab and not with IgM, IgA or IgE, for ELISA, immunohistochemistry, immunofluorescence and flow cytometry.",
+      "features": [],
+      "applications": [],
+      "contents": [],
+      "specs": [
+        {
+          "group": "Antibody data",
+          "rows": [
+            [
+              "Catalogue number",
+              "CSA3835"
+            ],
+            [
+              "Host",
+              "Mouse"
+            ],
+            [
+              "Reactivity",
+              "Human"
+            ],
+            [
+              "Applications",
+              "ELISA, Immunohistochemistry, Immunofluorescence, Flow cytometry"
+            ],
+            [
+              "Immunogen",
+              "Human IgG1 Fab"
+            ],
+            [
+              "Purification",
+              "The antibody was isolated from ascitic by immunoaffinity chromatography using antigens coupled to agarose beads."
+            ],
+            [
+              "Specificity",
+              "By immunoelectrophoresis and ELISA this antibody reacts specifically with Human IgG1 Fab, can not react with IgM, IgA, IgE."
+            ],
+            [
+              "Clonality",
+              "Monoclonal"
+            ],
+            [
+              "Conjugation",
+              "AcalephFluor647"
+            ],
+            [
+              "Form",
+              "1 mg/ml. Liquid in 0.01M Phosphate Buffered Saline, pH 7.2, containing 1% BSA, 50% glycerol, 0.02% Sodium Azide"
+            ],
+            [
+              "Dilution",
+              "IH (1/100 - 1/1000), IF (1/100 - 1/1000), FC (1/1000 - 1/4000), E (Use at an assay dependent concentration)"
+            ],
+            [
+              "Platform",
+              "Ex/Em = 650/665 nm"
+            ]
+          ]
+        },
+        {
+          "group": "Shipping and storage",
+          "rows": [
+            [
+              "Storage",
+              "Shipped at 4°C. Upon delivery aliquot and store at -20°C for one year. Avoid freeze/thaw cycles."
+            ],
+            [
+              "Intended use",
+              "For research use only"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "label": "Pack sizes",
+          "values": [
+            "100 μl",
+            "500 μl",
+            "1 ml"
+          ]
+        }
+      ],
+      "publications": [
+        {
+          "title": "A COVID-19 vaccine candidate using SpyCatcher multimerization of the SARS-CoV-2 spike protein receptor-binding domain induces potent neutralising antibody responses",
+          "pmid": "33483491"
+        },
+        {
+          "title": "In Vitro Evaluation of Genetically Unmodified Ligand-Armed Allogeneic Natural Killer Cells to Treat EGFR-Positive Glioblastoma",
+          "pmid": "39996727"
+        }
+      ],
+      "picture_caption": "AcalephFluor dye family emission spectra",
+      "docs": [
+        {
+          "label": "Data sheet",
+          "path": "assets/docs/cohesion/CSA3835.pdf"
+        }
+      ],
+      "image": "assets/cohesion-mouse-anti-human-igg-fab-af647-card.webp",
+      "hero_image": "assets/cohesion-mouse-anti-human-igg-fab-af647-main.webp",
+      "tile_image": "assets/cohesion-mouse-anti-human-igg-fab-af647-tile.webp"
+    }
+  ]
+}

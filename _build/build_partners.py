@@ -16,9 +16,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_virongy import (HERE, AMBER, NAVY, CARD, HAIRLINE, F_HEAD, F_MONO, esc, read,
                            write, replace_block)
 
-# In the order of the hero rows: the two exclusive ranges first, then Jena.
-# Status words come from the agreements: Virongy and Sepflow exclusive, Jena
-# authorised.
+# In the order of the hero rows: the exclusive ranges first, then Jena.
+# Status words come from the agreements: Virongy, Sepflow and Cohesion
+# exclusive, Jena authorised.
 PARTNERS = [
     ("virongy-products.json", "Virongy Biosciences", "USA", "assets/virongy-logo.webp",
      "Exclusive", "Pseudoviruses, neutralization assay kits, viral protein expression "
@@ -26,6 +26,9 @@ PARTNERS = [
     ("sepflow-products.json", "Sepflow", "China", "assets/sepflow-logo.webp",
      "Exclusive", "Chromatography and protein purification systems, ChromX software, "
      "pumps and valve modules.", "sepflow.html"),
+    ("cohesion-products.json", "Cohesion Biosciences", "UK", "assets/cohesion-logo.webp",
+     "Exclusive", "Assay kits, primary and secondary antibodies, ELISA kits and "
+     "research reagents.", "cohesion.html"),
     ("jena-products.json", "Jena Bioscience", "Germany", "assets/jena-logo.svg",
      "Authorised", "Nucleotides, click-chemistry nucleosides, dNTPs and Quantifoil® "
      "cryo-EM grids.", "jena.html"),
@@ -64,7 +67,7 @@ def build_hero_line():
         names = [(name, href) for _f, name, _c, _l, k, _b, href in PARTNERS if k == kind]
         if not names:
             continue
-        links = '<span class="amp-hd-sep" aria-hidden="true">&middot;</span>'.join(
+        links = '<span class="amp-hd-sep" aria-hidden="true">&middot;</span> '.join(
             '<a href="%s">%s</a>' % (href, esc(name)) for name, href in names)
         groups.append('<span class="amp-hd-grp amp-hd-%s"><span class="amp-hd-kind">%s '
                       'Distributor in India</span><span class="amp-hd-names">%s</span></span>'

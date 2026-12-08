@@ -20,14 +20,14 @@ import menu  # noqa: E402
 
 ROOT_PAGES = ["index.html", "products.html", "scientific-platforms.html",
               "support-training.html", "about.html", "connect.html", "virongy.html",
-              "sepflow.html", "jena.html",
+              "sepflow.html", "cohesion.html", "jena.html",
               "privacy-policy.html", "terms-of-use.html", "disclaimer.html"]
 
 
 def all_pages():
     """Root pages plus every generated product page under virongy/ and sepflow/."""
     out = [p for p in ROOT_PAGES if os.path.exists(os.path.join(SITE, p))]
-    for folder in ("virongy", "sepflow", "jena"):
+    for folder in ("virongy", "sepflow", "cohesion", "jena"):
         d = os.path.join(SITE, folder)
         if os.path.isdir(d):
             out += [folder + "/" + f for f in sorted(os.listdir(d)) if f.endswith(".html")]
@@ -60,11 +60,14 @@ def main():
         raise SystemExit("taxonomy errors:\n  " + "\n  ".join(bad))
 
     # Further partners, in the order of the homepage hero rows: the exclusive
-    # Sepflow range straight under Virongy's, then Jena.
+    # Sepflow and Cohesion ranges straight under Virongy's, then Jena.
     partners = [
         ("sepflow-products.json", "Sepflow",
          "Sepflow &ndash; Chromatography and Protein Purification Systems", "sepflow",
          "sepflow.html", "View the full Sepflow range", "Exclusive"),
+        ("cohesion-products.json", "Cohesion Biosciences",
+         "Cohesion Biosciences &ndash; Assay Kits and Antibodies", "cohesion",
+         "cohesion.html", "View the full Cohesion range", "Exclusive"),
         ("jena-products.json", "Jena Bioscience",
          "Jena Bioscience &ndash; Nucleotides, Nucleosides and Cryo-EM Grids", "jena",
          "jena.html", "View the full Jena Bioscience range", "Authorised"),

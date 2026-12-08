@@ -189,7 +189,7 @@ def build_hero_strip(data):
 
 
 def build_banner(data):
-    """Distributor card on products.html, after Virongy's and Sepflow's."""
+    """Distributor card on products.html, after the exclusive partners' cards."""
     hero = data["hero"]
     text = ("Ampbio is an authorised distributor in India for Jena Bioscience, Germany. "
             "%d products across nucleotides, click-chemistry nucleosides, dNTPs and "
