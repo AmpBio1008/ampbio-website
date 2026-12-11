@@ -39,6 +39,11 @@ PARTNERS = [
      [("Authorised", None, "jena.html")],
      "Nucleotides, click-chemistry nucleosides, dNTPs and Quantifoil® cryo-EM grids.",
      "jena.html"),
+    # authorisation letter of 9 Dec 2026: non-exclusive, one product
+    ("fujirebio-products.json", "Fujirebio", "Sweden", "assets/fujirebio-logo.svg",
+     [("Authorised", None, "fujirebio.html")],
+     "FITC anti-rabies monoclonal globulin for the direct fluorescent antibody test for "
+     "rabies.", "fujirebio.html"),
 ]
 
 
@@ -53,9 +58,9 @@ def status_lines(status):
         for i, (kind, scope, _h) in enumerate(status))
 
 
-def card(name, country, logo, status, blurb, href, n):
+def card(name, country, logo, status, blurb, href, n, span=None):
     return (
-        '\n        <a class="amp-platform amp-partner" href="%(href)s" style="display:flex;'
+        '\n        <a class="amp-platform amp-partner" href="%(href)s" style="%(span)sdisplay:flex;'
         'flex-direction:column;align-items:flex-start;gap:14px;background:%(card)s;'
         'border:1px solid %(hair)s;border-radius:15px;padding:24px 26px 22px;'
         'text-decoration:none">\n'
@@ -69,11 +74,12 @@ def card(name, country, logo, status, blurb, href, n):
         '<span style="color:#fff;font-weight:700">%(name)s</span>, %(country)s. '
         '%(blurb)s</span>\n'
         '          <span style="margin-top:auto;color:%(amber)s;font-weight:700;'
-        'font-size:0.9rem">View %(n)d products <span class="amp-arrow">&rarr;</span></span>\n'
+        'font-size:0.9rem">View %(n)d product%(s)s <span class="amp-arrow">&rarr;</span></span>\n'
         '        </a>' % {
             "href": href, "card": CARD, "hair": HAIRLINE, "logo": logo, "name": esc(name),
             "fm": F_MONO, "amber": AMBER, "status": status_lines(status), "country": country,
-            "blurb": esc(blurb), "n": n})
+            "blurb": esc(blurb), "n": n, "s": "" if n == 1 else "s",
+            "span": ("grid-column:span %d;" % span) if span else ""})
 
 
 def build_hero_line():
@@ -99,13 +105,20 @@ def build_hero_line():
 
 
 def build_band():
+    live = [p for p in PARTNERS if os.path.exists(os.path.join(HERE, p[0]))]
+    # Up to four partners share one row. Beyond that the exclusive partners
+    # take the first row and the authorised ones the second, each row filling
+    # the width: a 6-column grid, cards spanning 6 / (cards in their row).
+    exclusive = [p for p in live if p[4][0][0] == "Exclusive"]
+    split = len(live) > 4 and 0 < len(exclusive) < len(live) and 6 % len(exclusive) == 0 \
+        and 6 % (len(live) - len(exclusive)) == 0
+    cols = 6 if split else len(live)
     cards = []
-    for fname, name, country, logo, status, blurb, href in PARTNERS:
-        path = os.path.join(HERE, fname)
-        if not os.path.exists(path):
-            continue
-        n = len(json.load(io.open(path, encoding="utf-8"))["products"])
-        cards.append(card(name, country, logo, status, blurb, href, n))
+    for fname, name, country, logo, status, blurb, href in live:
+        n = len(json.load(io.open(os.path.join(HERE, fname), encoding="utf-8"))["products"])
+        in_row = len(exclusive) if status[0][0] == "Exclusive" else len(live) - len(exclusive)
+        cards.append(card(name, country, logo, status, blurb, href, n,
+                          6 // in_row if split else None))
     return (
         '\n  <section style="background:%(navy)s;padding:56px 0 60px">\n'
         '    <div style="max-width:1240px;margin:0 auto;padding:0 32px">\n'
@@ -122,7 +135,7 @@ def build_band():
         '      </div>\n'
         '    </div>\n'
         '  </section>\n  ' % {"navy": NAVY, "fh": F_HEAD, "fm": F_MONO, "amber": AMBER,
-                              "cards": "".join(cards), "cols": len(cards)})
+                              "cards": "".join(cards), "cols": cols})
 
 
 def main():

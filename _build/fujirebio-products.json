@@ -1,0 +1,73 @@
+{
+ "source": "fujirebio.com product page and product photograph, read Dec 2026",
+ "categories": [
+  "Immunofluorescence Reagents"
+ ],
+ "featured": [],
+ "lead": "Ampbio is an authorised distributor in India for Fujirebio. We supply Fujirebio's FITC Anti-Rabies Monoclonal Globulin, the conjugate for the direct fluorescent antibody test for rabies.",
+ "hero": {
+  "image": "assets/plat-vaccine.webp",
+  "alt": "Virus particle",
+  "position": "70% center"
+ },
+ "products": [
+  {
+   "slug": "fitc-anti-rabies-monoclonal-globulin",
+   "sku": "800-092",
+   "name": "FITC Anti-Rabies Monoclonal Globulin",
+   "category": "Immunofluorescence Reagents",
+   "summary": "FITC Anti-Rabies Monoclonal Globulin is used in the direct fluorescent antibody procedure for the in vitro detection of rabies in brains and submaxillary glands.",
+   "features": [],
+   "applications": [
+    "Direct fluorescent antibody (DFA) procedure",
+    "In vitro detection of rabies in brains and submaxillary glands"
+   ],
+   "ligands": [],
+   "contents": [
+    "1 vial FITC Anti-Rabies Monoclonal Globulin (conjugate), lyophilised",
+    "Reconstitute with 5.0 mL distilled water",
+    "Instructions for use"
+   ],
+   "options": [],
+   "specs": [
+    {
+     "group": "Product data",
+     "rows": [
+      [
+       "Product number",
+       "800-092"
+      ],
+      [
+       "Conjugate",
+       "FITC (fluorescein isothiocyanate)"
+      ],
+      [
+       "Antibody",
+       "Monoclonal"
+      ],
+      [
+       "Format",
+       "Lyophilised, 1 vial"
+      ],
+      [
+       "Intended use",
+       "For in vitro diagnostic use"
+      ],
+      [
+       "Warning",
+       "Contains sodium azide"
+      ],
+      [
+       "Manufacturer",
+       "Fujirebio"
+      ]
+     ]
+    }
+   ],
+   "docs": [],
+   "doc_count": 0,
+   "image": "assets/fujirebio-fitc-anti-rabies-monoclonal-globulin-card.webp",
+   "hero_image": "assets/fujirebio-fitc-anti-rabies-monoclonal-globulin-main.webp"
+  }
+ ]
+}

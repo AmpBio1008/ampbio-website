@@ -464,8 +464,8 @@ def write_sitemap(data):
                               for p in data["products"]]
     # The other partner ranges (build_sepflow.py, build_cohesion.py, build_jena.py),
     # whichever runs last. Each is inserted straight after virongy.html, so they
-    # are listed in reverse: the sitemap then reads Sepflow, Cohesion, Jena.
-    for folder in ("jena", "cohesion", "sepflow"):
+    # are listed in reverse: the sitemap then reads Sepflow, Cohesion, Jena, Fujirebio.
+    for folder in ("fujirebio", "jena", "cohesion", "sepflow"):
         d = os.path.join(SITE, folder)
         if os.path.isdir(d):
             urls.insert(urls.index(("virongy.html", "0.9")) + 1, (folder + ".html", "0.9"))

@@ -169,7 +169,7 @@ h1.amp-hero-h1 { font-size: clamp(1.6rem, 2.6vw, 2.3rem) !important; }
      232x156 cap keeps a tile well short of the full width, so each row reads as
      a run of products rather than a slideshow. */
   .amp-hero-strip { margin-top: 22px; gap: 10px; --spt: 14px; --spb: 16px; --bw: 124px; --fw: 20px;
-    --th: clamp(64px, calc((100vh - 566px) / var(--rows)), 140px); }
+    --th: clamp(64px, calc((100vh - 580px) / var(--rows)), 140px); }
   .amp-row-tag { padding: 0 8px 0 10px; gap: 7px; }
   .amp-hero-dist { margin-top: 14px; gap: 6px; flex-direction: column; align-items: flex-start;
     padding: 8px 12px 9px 8px; }
@@ -211,20 +211,21 @@ h1.amp-hero-h1 { font-size: clamp(1.6rem, 2.6vw, 2.3rem) !important; }
   .amp-hd-exclusive .amp-hd-names { font-size: 1.02rem; }
   .amp-hd-authorised .amp-hd-names { font-size: 0.84rem; }
   .amp-hero-strip { margin-top: 10px; gap: 6px; --spt: 8px; --spb: 10px;
-    --th: clamp(50px, calc((100vh - 423px) / var(--rows)), 140px); }
+    --th: clamp(50px, calc((100vh - 442px) / var(--rows)), 140px); }
   .amp-hero-strip .amp-mq-tile { gap: 5px !important; }
   .amp-hero-strip .amp-mq-tile > div:last-child { font-size: 0.82rem !important; }
   .amp-row-tag { gap: 5px; }
   .amp-row-logo { padding: 4px 6px; }
   .amp-row-logo img { height: 15px; }
-  .amp-row-status { font-size: 0.62rem; line-height: 1.15; }
+  .amp-row-status { font-size: 0.62rem; line-height: 1.1; }
 }
 /* "in India · scope" is kept on one line, except where even that is wider
    than a 320px phone */
 @media (max-width: 359px) { .amp-nw { white-space: normal !important; } }
 /* "Our partners" band under the homepage hero */
 @media (max-width: 1024px) { .amp-partner { padding: 20px 20px 18px !important; } }
-@media (max-width: 1100px) { .amp-partners { grid-template-columns: repeat(2,1fr) !important; } }
+@media (max-width: 1100px) { .amp-partners { grid-template-columns: repeat(2,1fr) !important; }
+  .amp-partner { grid-column: auto !important; } }
 @media (max-width: 760px) { .amp-partners { grid-template-columns: 1fr !important; }
   .amp-partner-status { letter-spacing: 0.1em !important; } }
 /* distributor banner on the Products page */
@@ -435,3 +436,10 @@ header.amp-scrolled { box-shadow: 0 1px 0 rgba(253,157,5,0.25); }
 @media (max-width: 1024px) {
   .amp-mm-mount { display: none !important; }   /* drawer is used instead */
 }
+/* Short laptop screens: the Products panel must end above the bottom of the
+   window (the header is fixed, so nothing below it can be scrolled to), so
+   its rows lose a little padding. */
+@media (min-width: 1025px) and (max-height: 780px) {
+  .amp-mm-d1 > li > a { padding-top: 6px !important; padding-bottom: 6px !important; } }
+@media (min-width: 1025px) and (max-height: 700px) {
+  .amp-mm-d1 > li > a { padding-top: 4px !important; padding-bottom: 4px !important; } }

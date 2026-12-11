@@ -31,6 +31,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://amps.bio/fujirebio.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://amps.bio/scientific-platforms.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -322,6 +327,11 @@
   </url>
   <url>
     <loc>https://amps.bio/virongy/retroviral-vector-customization-tool.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://amps.bio/fujirebio/fitc-anti-rabies-monoclonal-globulin.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

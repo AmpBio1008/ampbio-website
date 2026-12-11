@@ -20,14 +20,14 @@ import menu  # noqa: E402
 
 ROOT_PAGES = ["index.html", "products.html", "scientific-platforms.html",
               "support-training.html", "about.html", "connect.html", "virongy.html",
-              "sepflow.html", "cohesion.html", "jena.html",
+              "sepflow.html", "cohesion.html", "jena.html", "fujirebio.html",
               "privacy-policy.html", "terms-of-use.html", "disclaimer.html"]
 
 
 def all_pages():
     """Root pages plus every generated product page under virongy/ and sepflow/."""
     out = [p for p in ROOT_PAGES if os.path.exists(os.path.join(SITE, p))]
-    for folder in ("virongy", "sepflow", "cohesion", "jena"):
+    for folder in ("virongy", "sepflow", "cohesion", "jena", "fujirebio"):
         d = os.path.join(SITE, folder)
         if os.path.isdir(d):
             out += [folder + "/" + f for f in sorted(os.listdir(d)) if f.endswith(".html")]
@@ -73,6 +73,9 @@ def main():
         ("jena-products.json", "Jena Bioscience",
          "Jena Bioscience &ndash; Nucleotides, Nucleosides and Cryo-EM Grids", "jena",
          "jena.html", "View the full Jena Bioscience range", "Authorised"),
+        ("fujirebio-products.json", "Fujirebio",
+         "Fujirebio &ndash; Rabies Diagnostics", "fujirebio",
+         "fujirebio.html", "View the Fujirebio range", "Authorised"),
     ]
     rows = []
     for fname, label, title, folder, index, range_label, status in partners:

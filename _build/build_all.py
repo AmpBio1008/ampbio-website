@@ -17,7 +17,7 @@ Run this rather than a single builder, so no step is left out of date.
 import os, runpy, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-STEPS = ["build_virongy", "build_sepflow", "build_cohesion", "build_jena",
+STEPS = ["build_virongy", "build_sepflow", "build_cohesion", "build_jena", "build_fujirebio",
          "build_virongy",  # sitemap again, now every range folder exists
          "build_partners", "build_menu", "version_assets"]
 
